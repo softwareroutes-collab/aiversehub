@@ -1,0 +1,514 @@
+{
+  "metadata": {
+    "title": "AI Code Assistant Tools Research",
+    "description": "Comprehensive research on 17 leading AI code assistant tools",
+    "date_collected": "2025-10-28",
+    "total_tools": 17
+  },
+  "tools": [
+    {
+      "id": 1,
+      "name": "GitHub Copilot",
+      "description": "GitHub Copilot transforms the developer experience by providing contextualized AI assistance throughout the software development lifecycle, from code completions and chat assistance in the IDE to code explanations and answers to docs in GitHub.",
+      "website": "https://github.com/features/copilot",
+      "key_features": [
+        "Coding Agent",
+        "Multi-Model Support",
+        "Code Review",
+        "Next Edit Suggestions",
+        "Copilot Spaces"
+      ],
+      "pricing": {
+        "model": "Freemium",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["50 agent mode/chat requests per month", "2,000 completions per month", "Access to Claude Sonnet 3.5, GPT-4.1"]
+          },
+          {
+            "name": "Pro",
+            "price": "$10/month or $100/year",
+            "features": ["Unlimited agent mode and chats", "Unlimited code completions", "Access to GPT-5, Claude Sonnet 4, Gemini 2.5 Pro", "Coding agent"]
+          },
+          {
+            "name": "Pro+",
+            "price": "$39/month or $390/year",
+            "features": ["Everything in Pro", "Access to Claude Opus 4.1", "30x more premium requests", "GitHub Spark"]
+          },
+          {
+            "name": "Business",
+            "price": "Custom",
+            "features": ["Organizational license", "Policy management", "IP indemnity"]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "features": ["Custom private models", "Organization codebase indexing", "Tailored suggestions"]
+          }
+        ]
+      },
+      "logo_url": "https://github.githubassets.com/images/modules/site/copilot/copilot.png"
+    },
+    {
+      "id": 2,
+      "name": "Cursor",
+      "description": "Cursor is an AI-powered coding assistant that helps developers write code more efficiently and accurately by integrating AI into the development workflow with intelligent autocomplete and codebase understanding.",
+      "website": "https://www.cursor.com/",
+      "key_features": [
+        "Agent Code Generation",
+        "Autocomplete Prediction",
+        "Multi-Model Access",
+        "Codebase Understanding",
+        "GitHub & Slack Integration"
+      ],
+      "pricing": {
+        "model": "Freemium",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["Basic AI features", "Limited requests"]
+          },
+          {
+            "name": "Pro",
+            "price": "$20/month",
+            "features": ["Unlimited AI requests", "Advanced models", "Priority support"]
+          }
+        ]
+      },
+      "logo_url": "https://cdn.sanity.io/images/2hv88549/production/a07ff518beeee9fc023aeeb9028cf1236fe3763e-174x85.svg"
+    },
+    {
+      "id": 3,
+      "name": "Windsurf (formerly Codeium)",
+      "description": "Windsurf is the most intuitive AI coding experience, built to keep you and your team in flow with memories, lint fixing, and MCP support.",
+      "website": "https://codeium.com/",
+      "key_features": [
+        "Memory System",
+        "Auto Lint Fixing",
+        "MCP Support",
+        "Drag & Drop Images",
+        "Turbo Mode"
+      ],
+      "pricing": {
+        "model": "Freemium",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["Basic AI features", "Individual use"]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "features": ["Team collaboration", "Enterprise features", "Custom token plans"]
+          }
+        ]
+      },
+      "logo_url": "https://codeium.com/logo/windsurf-white-wordmark.svg"
+    },
+    {
+      "id": 4,
+      "name": "Tabnine",
+      "description": "Tabnine is an enterprise-focused AI coding assistant designed for regulated environments and organizations requiring strict IP controls, offering private deployment options, robust security, and advanced code review capabilities.",
+      "website": "https://www.tabnine.com/",
+      "key_features": [
+        "Private Deployment",
+        "Enterprise Security",
+        "Code Review Agent",
+        "IDE Coverage",
+        "Governance & SSO"
+      ],
+      "pricing": {
+        "model": "Paid (Free tier discontinued April 2025)",
+        "tiers": [
+          {
+            "name": "Dev",
+            "price": "$12/month (approx)",
+            "features": ["AI code completion", "Individual developer use", "Basic features"]
+          },
+          {
+            "name": "Enterprise",
+            "price": "$39+/month per user",
+            "features": ["Private deployment", "VPC/on-premise options", "Air-gapped environments", "Advanced security", "Code review agent"]
+          }
+        ]
+      },
+      "logo_url": "https://skywork-blog-image.oss-us-east-1.aliyuncs.com/wp-content/uploads/2025/09/8a8c5a187faf47308b1d9a6c9854ef4a.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Amazon Q Developer",
+      "description": "Amazon Q Developer is the most capable generative AI-powered assistant for software development, providing expert assistance on AWS with agentic capabilities for implementing features, testing, and code transformation.",
+      "website": "https://aws.amazon.com/q/developer/",
+      "key_features": [
+        "Agentic Capabilities",
+        "AWS Expert Assistance",
+        "Code Transformation",
+        "Security Scanning",
+        "Custom Recommendations"
+      ],
+      "pricing": {
+        "model": "Freemium",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["50 agentic chat interactions/month", "1,000 code transformation lines/month"]
+          },
+          {
+            "name": "Pro",
+            "price": "Custom",
+            "features": ["Unlimited interactions", "Private repository connections", "Enhanced features"]
+          }
+        ]
+      },
+      "logo_url": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/product-categories/developer-tools/approved/images/qdev_hero_condensed.3f0a6bbc500d3cce03fc3a48851945ed038137b0.png"
+    },
+    {
+      "id": 6,
+      "name": "Replit Agent",
+      "description": "Replit Agent is an AI tool that turns natural language prompts into fully functional apps and websites automatically, requiring no code.",
+      "website": "https://replit.com/ai",
+      "key_features": [
+        "Natural Language to Code",
+        "No-Code Development",
+        "Screenshot to App",
+        "Auto Bug Fixing",
+        "Instant Deployment"
+      ],
+      "pricing": {
+        "model": "Freemium",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["Basic AI features", "Limited projects"]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "features": ["Enterprise security", "Custom controls", "Contact sales"]
+          }
+        ]
+      },
+      "logo_url": "https://cdn.replit.com/dotcom/agent3logo.png"
+    },
+    {
+      "id": 7,
+      "name": "Sourcegraph Amp",
+      "description": "Amp is an AI coding agent built by Sourcegraph, engineered for agentic coding, autonomous reasoning, comprehensive code editing, and complex task execution for teams.",
+      "website": "https://sourcegraph.com/cody",
+      "key_features": [
+        "High-Quality Code Generation",
+        "Team Collaboration",
+        "IDE Agnostic",
+        "Enterprise Scalability",
+        "CLI Integration"
+      ],
+      "pricing": {
+        "model": "Freemium",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["Agentic coding", "Free credits", "Basic features"]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "features": ["Advanced security", "Compliance features", "Contact sales"]
+          }
+        ]
+      },
+      "logo_url": "https://cdn.prod.website-files.com/673f71b4ebbb99190437de75/68236435ced486a15d279d3b_01JQ9JNKEBSBQPRW7QKVN3VX5F.png"
+    },
+    {
+      "id": 8,
+      "name": "CodeGPT",
+      "description": "CodeGPT empowers developers and businesses to build and deploy AI coding agents securely and flexibly, integrating directly into Visual Studio Code and JetBrains with a BYOK (Bring Your Own Key) model for full data control.",
+      "website": "https://codegpt.co/",
+      "key_features": [
+        "BYOK Model",
+        "Multi-Model Flexibility",
+        "Total Visibility",
+        "IDE Integration",
+        "MCP & Rules Support"
+      ],
+      "pricing": {
+        "model": "Freemium",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["30 free interactions", "Agent and Planning mode", "Advanced autocomplete"]
+          },
+          {
+            "name": "BYOK Pro",
+            "price": "$8/month",
+            "features": ["Unlimited interactions", "All Free features", "Advanced autocomplete"]
+          },
+          {
+            "name": "AI-First Services",
+            "price": "Custom",
+            "features": ["AI Integration Consulting", "Custom AI Solutions", "Dedicated Support & Training"]
+          }
+        ]
+      },
+      "logo_url": "https://res.cloudinary.com/dc1m2w3xl/image/upload/v1756310109/codegpt/codegpt-logotype.png"
+    },
+    {
+      "id": 9,
+      "name": "JetBrains AI",
+      "description": "JetBrains AI provides intelligent coding assistance and AI solutions to optimize the development workflow, making it faster, more productive, and enjoyable with unlimited code completion and the Junie coding agent.",
+      "website": "https://www.jetbrains.com/ai/",
+      "key_features": [
+        "AI in IDEs",
+        "Junie Pair Programming",
+        "Mellum LLM",
+        "AI Enterprise",
+        "Unlimited Code Completion"
+      ],
+      "pricing": {
+        "model": "Freemium",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["Unlimited code completion", "Junie coding agent", "AI in all JetBrains IDEs"]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "features": ["Fine-grained control", "Budget management", "Security & compliance", "LLM provider selection"]
+          }
+        ]
+      },
+      "logo_url": "https://www.jetbrains.com/company/brand/img/jetbrains_logo.png"
+    },
+    {
+      "id": 10,
+      "name": "Augment Code",
+      "description": "Augment Code is an AI coding platform for real software, featuring autonomous software agents that can plan, build, and open Pull Requests end-to-end in your IDE and the cloud.",
+      "website": "https://www.augmentcode.com/",
+      "key_features": [
+        "Autonomous Software Agents",
+        "Context Engine",
+        "IDE Integration",
+        "CLI Support",
+        "Security & Privacy"
+      ],
+      "pricing": {
+        "model": "Paid",
+        "tiers": [
+          {
+            "name": "Pro",
+            "price": "$30/month",
+            "features": ["Autonomous agents", "Context retrieval", "Multi-IDE support", "CLI access"]
+          }
+        ]
+      },
+      "logo_url": "https://www.augmentcode.com/images/auggie.svg"
+    },
+    {
+      "id": 11,
+      "name": "Aider",
+      "description": "Aider lets you pair program with LLMs to start a new project or build on your existing codebase with support for cloud and local models.",
+      "website": "https://aider.chat/",
+      "key_features": [
+        "Cloud & Local LLM Support",
+        "Codebase Mapping",
+        "100+ Languages",
+        "Git Integration",
+        "In-IDE Usage"
+      ],
+      "pricing": {
+        "model": "Free (BYOK - Bring Your Own Key)",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0 (LLM API costs apply)",
+            "features": ["Free installation", "All features included", "User provides API keys", "Open source"]
+          }
+        ]
+      },
+      "logo_url": null
+    },
+    {
+      "id": 12,
+      "name": "Qodo (formerly Codium)",
+      "description": "Qodo is an AI-powered code integrity platform that provides AI agents for code, review, and workflows, designed to standardize code quality and accelerate development for engineering teams.",
+      "website": "https://www.qodo.ai/",
+      "key_features": [
+        "AI Code Review",
+        "Test Generation",
+        "Multi-Repo Understanding",
+        "Git Platform Integration",
+        "Code Integrity Focus"
+      ],
+      "pricing": {
+        "model": "Freemium",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["VS Code extension", "JetBrains plugin", "Qodo Merge for PR reviews", "Individual developers"]
+          },
+          {
+            "name": "Enterprise",
+            "price": "Custom",
+            "features": ["Team collaboration", "Scale optimization", "Organizational context", "Contact for pricing"]
+          }
+        ]
+      },
+      "logo_url": "https://www.qodo.ai/wp-content/uploads/2025/03/qodo-logo.svg"
+    },
+    {
+      "id": 13,
+      "name": "Pieces",
+      "description": "Pieces is an AI-powered long-term memory solution that automatically captures and organizes your workstream (code, docs, chats) across applications, making it easy to recall and apply context when needed.",
+      "website": "https://pieces.app/",
+      "key_features": [
+        "Automatic Memory Formation",
+        "Contextual Linking",
+        "Time-based Queries",
+        "Real-Time LLM Context",
+        "Private & Local by Default"
+      ],
+      "pricing": {
+        "model": "Not specified",
+        "tiers": [
+          {
+            "name": "Standard",
+            "price": "Not specified",
+            "features": ["On-device operation", "Privacy-focused", "LLM integration"]
+          }
+        ]
+      },
+      "logo_url": "https://framerusercontent.com/images/DESwXOwxULqdQDLPhX4nNvzy7Jc.png"
+    },
+    {
+      "id": 14,
+      "name": "Continue",
+      "description": "Continue is a Continuous AI platform that helps developers ship faster by delegating repetitive coding tasks, enabling them to focus on more complex and engaging work.",
+      "website": "https://www.continue.dev/",
+      "key_features": [
+        "Flexible Workflow Management",
+        "Automated Agent Types",
+        "CI/CD Integration",
+        "Multi-Model Support",
+        "Customizable AI Blocks"
+      ],
+      "pricing": {
+        "model": "Not specified",
+        "tiers": [
+          {
+            "name": "Standard",
+            "price": "See hub.continue.dev/pricing",
+            "features": ["Background agents", "CLI agents", "IDE agents", "Custom workflows"]
+          }
+        ]
+      },
+      "logo_url": "https://cdn.prod.website-files.com/663e06c56841363663ffbbcf/663e1b9fb023f0b622ad3608_log-text.svg"
+    },
+    {
+      "id": 15,
+      "name": "Cline",
+      "description": "Cline is an autonomous coding agent right in your IDE, capable of creating/editing files, executing commands, using the browser, and more with your permission every step of the way.",
+      "website": "https://github.com/cline/cline",
+      "key_features": [
+        "File Creation & Editing",
+        "Terminal Command Execution",
+        "Browser Automation",
+        "Custom Tools via MCP",
+        "Workspace Checkpoints"
+      ],
+      "pricing": {
+        "model": "Free (BYOK - Bring Your Own Key)",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0 (API costs apply)",
+            "features": ["VS Code extension", "All features included", "Open source", "51.7k GitHub stars"]
+          }
+        ]
+      },
+      "logo_url": null
+    },
+    {
+      "id": 16,
+      "name": "Supermaven",
+      "description": "Supermaven is an AI code completion tool designed to help developers write code faster by providing contextual suggestions and integrating with various IDEs and chat models (Note: Being sunset November 30, 2025 after Cursor acquisition).",
+      "website": "https://supermaven.com/",
+      "key_features": [
+        "1M Token Context Window",
+        "Fast AI Completion",
+        "Contextual Suggestions",
+        "IDE Compatibility",
+        "Integrated Chat"
+      ],
+      "pricing": {
+        "model": "Freemium (Service ending Nov 30, 2025)",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["Fast code suggestions", "Large codebase support", "7-day data retention"]
+          },
+          {
+            "name": "Pro",
+            "price": "$10/month",
+            "features": ["1M token context window", "Largest model", "$5/month chat credits", "30-day free trial"]
+          },
+          {
+            "name": "Team",
+            "price": "$10/month per user",
+            "features": ["All Pro features", "Unlimited users", "Centralized management"]
+          }
+        ]
+      },
+      "logo_url": "https://supermaven.com/_next/static/media/white-logo-text.5e0e8728.svg"
+    },
+    {
+      "id": 17,
+      "name": "Bolt.new",
+      "description": "Bolt.new is an AI-powered full-stack development platform that allows users to prompt, run, edit, and deploy full-stack web applications directly in the browser.",
+      "website": "https://bolt.new/",
+      "key_features": [
+        "Full-Stack Development",
+        "Browser-Based Deployment",
+        "Prompt-to-App",
+        "Real-Time Preview",
+        "Instant Hosting"
+      ],
+      "pricing": {
+        "model": "Freemium",
+        "tiers": [
+          {
+            "name": "Free",
+            "price": "$0/month",
+            "features": ["Basic AI features", "Limited projects", "Community support"]
+          },
+          {
+            "name": "Pro",
+            "price": "$20/month (approx)",
+            "features": ["Unlimited projects", "Advanced AI models", "Priority support"]
+          }
+        ]
+      },
+      "logo_url": null
+    }
+  ],
+  "notes": {
+    "data_collection_method": "Web scraping and content extraction from official websites",
+    "completeness": "17 tools researched with detailed information on features, pricing, and capabilities",
+    "updates": [
+      "Supermaven acquired by Cursor, service ending November 30, 2025",
+      "Codeium rebranded to Windsurf",
+      "Codium rebranded to Qodo",
+      "Tabnine discontinued free tier in April 2025",
+      "Amazon CodeWhisperer rebranded to Amazon Q Developer"
+    ]
+  }
+}

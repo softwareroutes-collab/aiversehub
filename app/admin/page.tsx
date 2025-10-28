@@ -4,11 +4,11 @@ import { useState, useEffect } from 'react'
 import { createClient } from '@/lib/supabase-client'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { Package, Settings, Activity, Users, Database, BarChart3 } from 'lucide-react'
+import { Package, Settings, Activity, Users, Database, BarChart3, Sparkles } from 'lucide-react'
 
 export default function AdminPage() {
-  const [user, setUser] = useState<any>(null)
-  const [profile, setProfile] = useState<any>(null)
+  const [adminEmail, setAdminEmail] = useState<string | null>(null)
+  const [isSuperAdmin, setIsSuperAdmin] = useState(false)
   const [stats, setStats] = useState({
     totalTools: 0,
     pendingTools: 0,
@@ -24,31 +24,46 @@ export default function AdminPage() {
   }, [])
 
   async function checkAdmin() {
-    const { data: { user } } = await supabase.auth.getUser()
-    
-    if (!user) {
-      router.push('/login')
+    // Check for admin session
+    const sessionToken = localStorage.getItem('admin_session')
+    const mustChangePwd = localStorage.getItem('admin_must_change_pwd')
+
+    if (!sessionToken) {
+      router.push('/admin/login')
       return
     }
 
-    setUser(user)
-
-    // Check if user is admin
-    const { data: profileData } = await supabase
-      .from('user_profiles')
-      .select('*')
-      .eq('id', user.id)
-      .maybeSingle()
-
-    if (!profileData || profileData.role !== 'admin') {
-      alert('Access denied. Admin privileges required.')
-      router.push('/dashboard')
+    // If must change password, redirect
+    if (mustChangePwd === 'true') {
+      router.push('/admin/change-password')
       return
     }
 
-    setProfile(profileData)
-    await loadStats()
-    setLoading(false)
+    try {
+      // Verify session
+      const { data, error } = await supabase.rpc('verify_admin_session', {
+        p_session_token: sessionToken
+      })
+
+      if (error) throw error
+
+      if (!data || data.length === 0) {
+        localStorage.clear()
+        router.push('/admin/login')
+        return
+      }
+
+      const adminData = data[0]
+      setAdminEmail(adminData.email)
+      setIsSuperAdmin(adminData.is_super_admin)
+      
+      await loadStats()
+      setLoading(false)
+    } catch (err) {
+      console.error('Session verification error:', err)
+      localStorage.clear()
+      router.push('/admin/login')
+    }
   }
 
   async function loadStats() {
@@ -94,8 +109,32 @@ export default function AdminPage() {
     <div className="bg-gray-50 min-h-screen">
       <div className="bg-gradient-to-r from-purple-600 to-pink-600 text-white">
         <div className="container mx-auto px-4 py-8">
-          <h1 className="text-4xl font-bold mb-2">Admin Panel</h1>
-          <p className="text-purple-100">Manage your AI Tools Directory</p>
+          <div className="flex justify-between items-center">
+            <div>
+              <h1 className="text-4xl font-bold mb-2">Admin Panel</h1>
+              <p className="text-purple-100">Manage your AI Tools Directory</p>
+              {adminEmail && (
+                <p className="text-sm text-purple-200 mt-1">Logged in as: {adminEmail}</p>
+              )}
+            </div>
+            <div className="flex gap-3">
+              <Link
+                href="/admin/change-password"
+                className="px-4 py-2 bg-white/20 hover:bg-white/30 rounded-lg transition"
+              >
+                Change Password
+              </Link>
+              <button
+                onClick={() => {
+                  localStorage.clear()
+                  router.push('/admin/login')
+                }}
+                className="px-4 py-2 bg-white text-purple-600 rounded-lg hover:bg-gray-100 transition"
+              >
+                Logout
+              </button>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -157,6 +196,15 @@ export default function AdminPage() {
                 {stats.pendingTools} pending
               </span>
             )}
+          </Link>
+
+          <Link
+            href="/admin/discovery"
+            className="bg-gradient-to-br from-indigo-600 to-purple-600 text-white rounded-lg shadow p-6 hover:shadow-lg transition group"
+          >
+            <Sparkles className="h-10 w-10 mb-4 group-hover:scale-110 transition" />
+            <h3 className="font-semibold text-xl mb-2">AI Tool Discovery</h3>
+            <p className="text-indigo-100">Automated tool search & import</p>
           </Link>
 
           <Link

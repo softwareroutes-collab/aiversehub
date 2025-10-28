@@ -1,0 +1,212 @@
+{
+  "audio_music_tools": [
+    {
+      "name": "ElevenLabs",
+      "description": "Advanced AI voice platform for creating realistic voice overs, conversational AI agents, and AI-generated music with emotional depth and multi-language support.",
+      "website": "https://elevenlabs.io/",
+      "key_features": [
+        "Text-to-Speech (29+ languages)",
+        "AI Voice Cloning",
+        "Conversational AI Agents",
+        "Dubbing Studio (30+ languages)",
+        "AI Music Generator"
+      ],
+      "pricing_model": "Freemium: Free (10k credits/mo), Starter ($5/mo, 30k credits), Creator ($22/mo, 100k credits), Pro ($99/mo, 500k credits), Scale ($330/mo, 2M+ credits), Business ($1,320/mo, 11M+ credits), Enterprise (custom pricing)",
+      "logo_url": null
+    },
+    {
+      "name": "Suno",
+      "description": "AI music generator that creates original songs with vocals and instrumentals from text prompts, supporting various genres and styles.",
+      "website": "https://suno.com/",
+      "key_features": [
+        "AI Music Generation (v5 model)",
+        "Stem Extraction (12 tracks)",
+        "Personas (consistent voice)",
+        "Advanced Editing",
+        "Commercial Use Rights"
+      ],
+      "pricing_model": "Freemium: Free (50 credits/day), Pro ($8/mo, 2,500 credits/mo), Premier ($24/mo, 10,000 credits/mo)",
+      "logo_url": null
+    },
+    {
+      "name": "Udio",
+      "description": "AI music creation platform for generating, editing, and sharing music with voice control, style blending, and stem downloads.",
+      "website": "https://www.udio.com/",
+      "key_features": [
+        "AI Music Generation",
+        "Voice Control Library",
+        "Stem Downloads",
+        "Style Reference & Blending",
+        "Audio Upload Integration"
+      ],
+      "pricing_model": "Freemium: Free (100 credits/mo), Standard ($10/mo or $8/mo annually, 1,200 credits), Pro ($30/mo or $24/mo annually, 4,800 credits)",
+      "logo_url": null
+    },
+    {
+      "name": "Murf AI",
+      "description": "AI voice generator with 200+ realistic voices in 20+ languages for creating professional voiceovers with advanced customization and pronunciation control.",
+      "website": "https://murf.ai/",
+      "key_features": [
+        "200+ AI Voices (20+ languages)",
+        "Voice Cloning",
+        "Pronunciation Library",
+        "Voice Styles & Emotions",
+        "Tool Integrations (PowerPoint, Canva)"
+      ],
+      "pricing_model": "Freemium: Free (10 min voice generation), Creator ($19/mo, 24 hrs/year), Business ($66/mo, 96 hrs/year), Enterprise (custom pricing)",
+      "logo_url": "https://murf.ai/public-assets/v2-assets/logos/murf-icon.svg"
+    },
+    {
+      "name": "Play.ht",
+      "description": "AI voice generator platform with 800+ ultra-realistic voices for text-to-speech, voice cloning, and multilingual speech synthesis.",
+      "website": "https://play.ht/",
+      "key_features": [
+        "800+ Natural AI Voices (40+ languages)",
+        "Voice Cloning",
+        "Cross-Language Voice Cloning",
+        "Multi-Voice Feature",
+        "API Integration"
+      ],
+      "pricing_model": "Freemium: Free plan available, Creator ($19/mo), Unlimited ($99/mo), Enterprise (custom pricing)",
+      "logo_url": null
+    },
+    {
+      "name": "Descript",
+      "description": "AI video and podcast editor with text-based editing, allowing users to edit audio and video content by editing an automatic transcript.",
+      "website": "https://www.descript.com/",
+      "key_features": [
+        "Text-Based Editing",
+        "AI Tools (Green Screen, Studio Sound)",
+        "Underlord AI Co-Editor",
+        "Multitrack Audio Editing",
+        "Screen Recording"
+      ],
+      "pricing_model": "Freemium: Free (1 media hr/mo), Hobbyist ($16/mo, 10 hrs), Creator ($24/mo, 30 hrs)",
+      "logo_url": "https://descript-website.vercel.app/images/descript-logo.svg"
+    },
+    {
+      "name": "Adobe Podcast",
+      "description": "Web-based AI audio recording and editing platform that enhances voice recordings to sound professional with noise and echo removal.",
+      "website": "https://podcast.adobe.com/",
+      "key_features": [
+        "AI Audio Enhancement",
+        "Text-Based Audio Editing",
+        "Mic Check",
+        "Auto Subtitle Generator",
+        "Remote Recording"
+      ],
+      "pricing_model": "Freemium: Free plan (30 min max duration), Premium ($9.99/mo or $99.99/year)",
+      "logo_url": null
+    },
+    {
+      "name": "Speechify",
+      "description": "Text-to-speech reader with 200+ natural AI voices that converts written content into audio at adjustable speeds up to 4.5x for various platforms.",
+      "website": "https://speechify.com/",
+      "key_features": [
+        "200+ AI Voices (60+ languages)",
+        "Speed Control (up to 4.5x)",
+        "Text Highlighting",
+        "Scan & Listen",
+        "Voice Cloning"
+      ],
+      "pricing_model": "Freemium: Free (limited), Premium ($11.58/mo annually or $29/mo)",
+      "logo_url": "https://website.cdn.speechify.com/speechify-logo-v2.svg?quality=95&width=2800"
+    },
+    {
+      "name": "LOVO",
+      "description": "Award-winning AI voice generator with 500+ voices in 100 languages, integrated with Genny platform for voice and video editing.",
+      "website": "https://lovo.ai/",
+      "key_features": [
+        "500+ Voices (100 languages, 30+ emotions)",
+        "Voice Cloning",
+        "Auto Subtitle Generator (20+ languages)",
+        "AI Writer",
+        "Video Editing Platform (Genny)"
+      ],
+      "pricing_model": "Freemium: Free trial (14-day), Basic ($19/mo), Pro ($39-48/mo), Enterprise (custom pricing)",
+      "logo_url": null
+    },
+    {
+      "name": "Soundraw",
+      "description": "AI music generator for creating 100% copyright-safe, royalty-free beats with customizable instruments and genre blending.",
+      "website": "https://soundraw.io/",
+      "key_features": [
+        "100% Royalty-Free Music",
+        "Track Editing & Personalization",
+        "Genre Blending",
+        "Unlimited Music Generation",
+        "High-Quality Downloads (WAV, STEMS)"
+      ],
+      "pricing_model": "Paid: Creator ($19.99/mo or $11.04/mo annually), Artist Starter ($39.99/mo or $19.49/mo annually), Artist Pro ($59.99/mo or $23.39/mo annually), Artist Unlimited ($99.99/mo or $32.49/mo annually), Enterprise (custom)",
+      "logo_url": "https://cdn.soundraw.io/logo_soundraw_v2.webp"
+    },
+    {
+      "name": "Boomy",
+      "description": "AI-powered generative music platform that enables anyone to create, share, and monetize original songs with full commercial rights.",
+      "website": "https://boomy.com/",
+      "key_features": [
+        "AI Song Generation",
+        "No Music Experience Required",
+        "Full Commercial Rights",
+        "Music Distribution",
+        "Global Creator Community"
+      ],
+      "pricing_model": "Freemium: Free (limited downloads/releases), Creator ($9.99/mo), Pro ($29.99/mo)",
+      "logo_url": null
+    },
+    {
+      "name": "Resemble AI",
+      "description": "AI voice generator platform with real-time voice cloning, text-to-speech with tone and emotion control, and deepfake detection.",
+      "website": "https://www.resemble.ai/",
+      "key_features": [
+        "Real-Time Voice Cloning",
+        "Text-to-Speech (142+ languages)",
+        "Emotion & Tone Control",
+        "Deepfake Detection",
+        "API Integration"
+      ],
+      "pricing_model": "Freemium: Free (150 seconds, then pay-as-you-go $0.018/min), Creator ($19/mo), Professional ($60/mo), Enterprise (custom)",
+      "logo_url": null
+    },
+    {
+      "name": "Voicemod",
+      "description": "Real-time AI voice changer and soundboard with 200+ voices and sound effects for gaming, streaming, and online communication on PC and Mac.",
+      "website": "https://www.voicemod.net/",
+      "key_features": [
+        "Real-Time Voice Changing (200+ voices)",
+        "Soundboard & Effects",
+        "Voicelab (Custom Voice Creation)",
+        "Noise Suppression",
+        "Platform Compatibility (Discord, Zoom, etc.)"
+      ],
+      "pricing_model": "Freemium: Free (rotating voices), Pro ($10/mo or $39.99 lifetime)",
+      "logo_url": "https://www.voicemod.net/new/wp-content/uploads/2024/03/voicemod.png"
+    },
+    {
+      "name": "Voice.ai",
+      "description": "AI voice platform offering next-gen voice agents, text-to-speech, voice cloning from 10-second audio, and a free real-time voice changer.",
+      "website": "https://voice.ai/",
+      "key_features": [
+        "AI Voice Agents",
+        "Text-to-Speech (15+ languages)",
+        "Voice Cloning (10-second audio)",
+        "Real-Time Voice Changer",
+        "Enterprise Solutions"
+      ],
+      "pricing_model": "Freemium: Free (voice changer), Enterprise (contact sales for AI agents & TTS)",
+      "logo_url": null
+    }
+  ],
+  "metadata": {
+    "total_tools": 14,
+    "generated_date": "2025-10-28",
+    "categories": [
+      "Text-to-Speech",
+      "Voice Cloning",
+      "AI Music Generation",
+      "Voice Changing",
+      "Audio Editing",
+      "Podcast Tools"
+    ]
+  }
+}

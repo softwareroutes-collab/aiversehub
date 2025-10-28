@@ -9,9 +9,28 @@ export async function GET(request: NextRequest) {
 
   if (code) {
     const supabase = createRouteHandlerClient({ cookies })
-    await supabase.auth.exchangeCodeForSession(code)
+    const { data } = await supabase.auth.exchangeCodeForSession(code)
+    
+    // Create user profile for OAuth users if they don't have one
+    if (data.user) {
+      const { data: existingProfile } = await supabase
+        .from('user_profiles')
+        .select('id')
+        .eq('id', data.user.id)
+        .single()
+      
+      if (!existingProfile) {
+        await supabase
+          .from('user_profiles')
+          .insert({
+            id: data.user.id,
+            role: 'user',
+            subscription_tier: 'free',
+          })
+      }
+    }
   }
 
-  // URL to redirect to after sign in process completes
-  return NextResponse.redirect(requestUrl.origin)
+  // Redirect to dashboard after successful OAuth sign in
+  return NextResponse.redirect(`${requestUrl.origin}/dashboard`)
 }

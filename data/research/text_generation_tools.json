@@ -1,0 +1,268 @@
+{
+  "data_collection_date": "2025-10-28",
+  "total_tools": 16,
+  "tools": [
+    {
+      "id": 1,
+      "name": "ChatGPT",
+      "description": "A conversational AI platform offering powerful language models for chat, writing, coding, and analysis across multiple use cases.",
+      "website": "https://openai.com/chatgpt/",
+      "logo_url": "https://openai.com/content/images/2023/04/openai_lockup.svg",
+      "key_features": [
+        "Advanced AI Models",
+        "Multi-modal Support",
+        "Voice Interaction",
+        "Code Generation",
+        "Image Creation"
+      ],
+      "pricing_model": "Freemium - Free tier available, Plus at $20/month, Pro at $200/month, Business and Enterprise with custom pricing"
+    },
+    {
+      "id": 2,
+      "name": "Claude",
+      "description": "An AI thinking partner designed for problem-solving, offering expert-level collaboration for complex challenges across coding, research, and writing.",
+      "website": "https://www.anthropic.com/claude",
+      "logo_url": "https://www.anthropic.com/_next/image?url=%2Fimages%2Ficons%2Fclaude-logomark.png",
+      "key_features": [
+        "Deep Reasoning",
+        "Document Analysis",
+        "Coding Assistant",
+        "Research Tools",
+        "Artifact Creation"
+      ],
+      "pricing_model": "Freemium - Free tier available, Pro plan, Team plan, and Enterprise plan with custom pricing"
+    },
+    {
+      "id": 3,
+      "name": "Google Gemini",
+      "description": "Google's personal AI assistant offering conversational AI capabilities integrated with Google services and enterprise solutions.",
+      "website": "https://gemini.google.com/",
+      "logo_url": "https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg",
+      "key_features": [
+        "Google Integration",
+        "Multi-modal AI",
+        "Enterprise Search",
+        "Workspace Integration",
+        "Advanced Reasoning"
+      ],
+      "pricing_model": "Freemium - Free tier available, Advanced at $19.99/month, Business plans starting at $20/user/month"
+    },
+    {
+      "id": 4,
+      "name": "Jasper AI",
+      "description": "A generative AI platform built for marketing teams to create on-brand written and visual content at scale with advanced customization.",
+      "website": "https://www.jasper.ai/",
+      "logo_url": "https://www.jasper.ai/hubfs/jasper-logo.svg",
+      "key_features": [
+        "Brand Voice",
+        "Marketing Templates",
+        "Team Collaboration",
+        "API Integration",
+        "Image Generation"
+      ],
+      "pricing_model": "Paid - Pro plan at $69/month (or $59/month annually), Business plan with custom pricing, 7-day free trial"
+    },
+    {
+      "id": 5,
+      "name": "Copy.ai",
+      "description": "The first AI-Native Go-To-Market platform designed to automate GTM workflows and eliminate repetitive marketing tasks.",
+      "website": "https://www.copy.ai/",
+      "logo_url": "https://www.copy.ai/hubfs/raw_assets/public/copyai/images/logo.svg",
+      "key_features": [
+        "GTM Workflows",
+        "Content Automation",
+        "AI Agents",
+        "Team Collaboration",
+        "2000+ Integrations"
+      ],
+      "pricing_model": "Freemium - Free trial available, Starter at $49/month, Advanced plan and Enterprise with custom pricing"
+    },
+    {
+      "id": 6,
+      "name": "Writesonic",
+      "description": "AI Search Visibility Tracking & Optimization Platform for tracking brand visibility across AI platforms and creating SEO-optimized content.",
+      "website": "https://writesonic.com/",
+      "logo_url": "https://writesonic.com/static/images/ws-logo.svg",
+      "key_features": [
+        "AI Visibility Tracking",
+        "SEO Optimization",
+        "Content Creation",
+        "Citation Analysis",
+        "Multi-platform Monitoring"
+      ],
+      "pricing_model": "Freemium - Free trial available, Lite at $39/month, Standard at $99/month, Professional at $249/month"
+    },
+    {
+      "id": 7,
+      "name": "Rytr",
+      "description": "A free AI writing assistant and content generator for creating high-quality short-form content in over 40 use cases and 30+ languages.",
+      "website": "https://rytr.me/",
+      "logo_url": "https://rytr.me/static/images/logo-new.svg",
+      "key_features": [
+        "40+ Use Cases",
+        "30+ Languages",
+        "Custom Tone",
+        "Plagiarism Checker",
+        "Browser Extension"
+      ],
+      "pricing_model": "Freemium - Free plan (10K characters/month), Unlimited at $7.50/month, Premium at $24.16/month"
+    },
+    {
+      "id": 8,
+      "name": "QuillBot",
+      "description": "A complete writing solution with AI-powered paraphrasing, grammar checking, and writing enhancement tools for polished content.",
+      "website": "https://quillbot.com/",
+      "logo_url": "https://quillbot.com/images/quillbot-logo.svg",
+      "key_features": [
+        "Paraphrasing Tool",
+        "Grammar Checker",
+        "AI Detector",
+        "Citation Generator",
+        "Summarizer"
+      ],
+      "pricing_model": "Freemium - Free plan available, Premium at $8.33/month (annual) or $19.95/month"
+    },
+    {
+      "id": 9,
+      "name": "Grammarly",
+      "description": "AI writing assistance tool for producing clear, credible, and impactful writing with advanced grammar checking and tone adjustment.",
+      "website": "https://www.grammarly.com/",
+      "logo_url": "https://static.grammarly.com/assets/files/efe230cb4ec0678c7c006b935a2df65a/logo.svg",
+      "key_features": [
+        "Grammar Checker",
+        "Tone Detector",
+        "AI Writing Assistant",
+        "Plagiarism Checker",
+        "Brand Voice"
+      ],
+      "pricing_model": "Freemium - Free plan available, Pro at $12/month (annual) or $30/month, Enterprise with custom pricing"
+    },
+    {
+      "id": 10,
+      "name": "Wordtune",
+      "description": "AI-powered paraphrasing and writing assistant that transforms scattered thoughts into clear, accurate language with confidence.",
+      "website": "https://www.wordtune.com/",
+      "logo_url": "https://www.wordtune.com/images/wordtune-logo.svg",
+      "key_features": [
+        "Paraphrasing",
+        "Tone Adjustment",
+        "Summarization",
+        "Smart Translation",
+        "Grammar Checker"
+      ],
+      "pricing_model": "Freemium - Free version available, Premium plans with student discounts and business options"
+    },
+    {
+      "id": 11,
+      "name": "Notion AI",
+      "description": "An AI workspace that integrates writing, search, meeting notes, and automation into a single platform with built-in AI agents.",
+      "website": "https://www.notion.com/",
+      "logo_url": "https://www.notion.so/front-static/logo-ios.png",
+      "key_features": [
+        "AI Agents",
+        "Enterprise Search",
+        "Meeting Notes",
+        "Task Automation",
+        "Workspace Integration"
+      ],
+      "pricing_model": "Freemium - Free plan available, AI add-on at $8-20/user/month depending on plan (Plus, Business, Enterprise)"
+    },
+    {
+      "id": 12,
+      "name": "LanguageTool",
+      "description": "AI-based grammar checker and comprehensive writing assistant supporting 30+ languages with advanced style and punctuation correction.",
+      "website": "https://languagetool.org/",
+      "logo_url": "https://languagetool.org/images/logo/LanguageTool-Logo.svg",
+      "key_features": [
+        "30+ Languages",
+        "Grammar Checking",
+        "Style Improvement",
+        "Paraphrasing",
+        "Picky Mode"
+      ],
+      "pricing_model": "Freemium - Free version available, Premium at $4.99/month (annual) or $19.90/month, Team plans available"
+    },
+    {
+      "id": 13,
+      "name": "Sudowrite",
+      "description": "AI writing partner specifically designed for fiction writers, helping with creative storytelling from brainstorming to final revisions.",
+      "website": "https://www.sudowrite.com/",
+      "logo_url": "https://www.sudowrite.com/assets/logo.svg",
+      "key_features": [
+        "Fiction Writing",
+        "Story Bible",
+        "Character Development",
+        "Scene Expansion",
+        "Creative Feedback"
+      ],
+      "pricing_model": "Paid - Hobby & Student at $19/month (or $10/month annually), Professional at $29/month, Max at $59/month"
+    },
+    {
+      "id": 14,
+      "name": "Anyword",
+      "description": "AI content platform with performance prediction and A/B-tested data integration for creating high-performing, on-brand marketing copy.",
+      "website": "https://www.anyword.com/",
+      "logo_url": "https://www.anyword.com/wp-content/themes/anyword/assets/images/logo.svg",
+      "key_features": [
+        "Performance Prediction",
+        "A/B Testing Data",
+        "Brand Voice",
+        "Content Intelligence",
+        "Enterprise Security"
+      ],
+      "pricing_model": "Paid - Starter at $39-49/month, Data-Driven at $99/month, Business at $349-499/month, Enterprise with custom pricing"
+    },
+    {
+      "id": 15,
+      "name": "ContentBot",
+      "description": "AI content automation platform offering custom workflows, bulk content generation, and multi-language support for digital marketers.",
+      "website": "https://contentbot.ai/",
+      "logo_url": "https://contentbot.ai/images/logo.svg",
+      "key_features": [
+        "AI Workflows",
+        "Bulk Generation",
+        "110+ Languages",
+        "Content Humanizer",
+        "WordPress Plugin"
+      ],
+      "pricing_model": "Flexible - Prepaid at $0.5/1000 words, Starter at $9/month, Premium at $29/month, Premium Plus at $49/month"
+    },
+    {
+      "id": 16,
+      "name": "Frase",
+      "description": "AI-powered SEO and GEO platform for creating content that ranks on Google and gets cited by AI platforms like ChatGPT and Perplexity.",
+      "website": "https://frase.io/",
+      "logo_url": "https://frase.io/wp-content/uploads/2023/01/frase-logo.svg",
+      "key_features": [
+        "SEO Optimization",
+        "GEO Optimization",
+        "SERP Analysis",
+        "Content Opportunities",
+        "Brand Voice"
+      ],
+      "pricing_model": "Freemium - Free trial (3 documents), Starter at $38/month, Professional at $98/month, Pay-per-document from $3.50"
+    }
+  ],
+  "metadata": {
+    "collection_method": "Web scraping and official website extraction",
+    "sources": [
+      "https://openai.com/chatgpt/pricing/",
+      "https://www.anthropic.com/claude",
+      "https://gemini.google.com/",
+      "https://www.jasper.ai/pricing",
+      "https://www.copy.ai/",
+      "https://writesonic.com/",
+      "https://rytr.me/",
+      "https://quillbot.com/",
+      "https://www.grammarly.com/",
+      "https://www.wordtune.com/",
+      "https://www.notion.com/",
+      "https://languagetool.org/",
+      "https://www.sudowrite.com/",
+      "https://www.anyword.com/",
+      "https://contentbot.ai/",
+      "https://frase.io/"
+    ],
+    "notes": "Logo URLs are referenced from official brand assets where available. Some pricing models may vary by region or promotional offers. All information is current as of October 28, 2025."
+  }
+}

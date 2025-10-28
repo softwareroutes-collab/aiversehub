@@ -271,7 +271,7 @@ export default function HomePage() {
         <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-12 text-white text-center">
           <h2 className="text-4xl font-bold mb-4">Ready to Explore More?</h2>
           <p className="text-xl mb-8 text-blue-100">
-            Sign up to save your favorite tools, access premium tutorials, and get personalized recommendations.
+            Sign up to save your favorite tools and get personalized recommendations.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link 
@@ -281,10 +281,10 @@ export default function HomePage() {
               Get Started Free
             </Link>
             <Link 
-              href="/pricing" 
+              href="/tools" 
               className="px-8 py-4 border-2 border-white rounded-full font-semibold hover:bg-white hover:text-blue-600 transition"
             >
-              View Pricing
+              Browse All Tools
             </Link>
           </div>
         </div>

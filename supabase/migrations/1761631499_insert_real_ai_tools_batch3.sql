@@ -1,0 +1,21 @@
+-- Migration: insert_real_ai_tools_batch3
+-- Created at: 1761631499
+
+-- Audio/Music Tools + Code Assistants
+INSERT INTO tools (id, name, slug, description, website_url, category_id, tags, pricing, status, view_count, click_count, is_sponsored) VALUES
+-- Audio/Music Tools
+('44444444-4444-4444-4444-444444444441', 'ElevenLabs', 'elevenlabs', 'Advanced AI voice platform with TTS, voice cloning, and conversational agents', 'https://elevenlabs.io', '54cd415d-b829-45fd-9717-31401ade5550', '{"voice cloning","tts","ai voices","realistic"}', '{"type": "Freemium", "starts_at": "$5/mo"}', 'approved', 220, 66, false),
+('44444444-4444-4444-4444-444444444442', 'Suno AI', 'suno-ai', 'AI music generator with v5 model and stem extraction', 'https://suno.ai', '54cd415d-b829-45fd-9717-31401ade5550', '{"music generation","ai music","stems","v5"}', '{"type": "Freemium", "starts_at": "$8/mo"}', 'approved', 190, 57, false),
+('44444444-4444-4444-4444-444444444443', 'Udio', 'udio', 'AI music creation with voice control and style blending', 'https://www.udio.com', '54cd415d-b829-45fd-9717-31401ade5550', '{"music generation","voice control","style blending"}', '{"type": "Freemium", "starts_at": "$10/mo"}', 'approved', 135, 41, false),
+('44444444-4444-4444-4444-444444444444', 'Murf AI', 'murf-ai', 'AI voice generator with 200+ voices in 20+ languages', 'https://murf.ai', '54cd415d-b829-45fd-9717-31401ade5550', '{"voice generation","multilingual","tts","studio"}', '{"type": "Freemium", "starts_at": "$19/mo"}', 'approved', 105, 32, false),
+('44444444-4444-4444-4444-444444444445', 'Play.ht', 'play-ht', '800+ ultra-realistic AI voices with cross-language cloning', 'https://play.ht', '54cd415d-b829-45fd-9717-31401ade5550', '{"voice cloning","realistic","multilingual","tts"}', '{"type": "Freemium", "starts_at": "$19.50/mo"}', 'approved', 95, 29, false),
+('44444444-4444-4444-4444-444444444446', 'Adobe Podcast', 'adobe-podcast', 'Web-based AI audio enhancement and editing tool', 'https://podcast.adobe.com', '54cd415d-b829-45fd-9717-31401ade5550', '{"podcast","audio editing","enhancement","adobe"}', '{"type": "Free"}', 'approved', 120, 36, false),
+
+-- Code Assistant Tools
+('55555555-5555-5555-5555-555555555551', 'GitHub Copilot', 'github-copilot', 'AI pair programmer integrated with GitHub for code completion and generation', 'https://github.com/features/copilot', '6237ba0c-73ba-4c02-8a74-c541c20f7212', '{"code completion","github","ai coding","integration"}', '{"type": "Freemium", "starts_at": "$10/mo"}', 'approved', 350, 105, false),
+('55555555-5555-5555-5555-555555555552', 'Cursor', 'cursor', 'AI-first code editor with chat, inline editing, and codebase understanding', 'https://www.cursor.com', '6237ba0c-73ba-4c02-8a74-c541c20f7212', '{"code editor","ai chat","inline editing","codebase"}', '{"type": "Freemium", "starts_at": "$20/mo"}', 'approved', 280, 84, false),
+('55555555-5555-5555-5555-555555555553', 'Windsurf', 'windsurf', 'AI coding assistant with advanced code completion (formerly Codeium)', 'https://codeium.com/windsurf', '6237ba0c-73ba-4c02-8a74-c541c20f7212', '{"code completion","ai assistant","free tier","fast"}', '{"type": "Freemium"}', 'approved', 165, 50, false),
+('55555555-5555-5555-5555-555555555554', 'Tabnine', 'tabnine', 'AI code assistant with privacy-first approach and team features', 'https://www.tabnine.com', '6237ba0c-73ba-4c02-8a74-c541c20f7212', '{"code completion","privacy","team","enterprise"}', '{"type": "Paid", "starts_at": "$12/mo"}', 'approved', 125, 38, false),
+('55555555-5555-5555-5555-555555555555', 'Amazon Q Developer', 'amazon-q-developer', 'AWS AI coding assistant integrated with development tools', 'https://aws.amazon.com/q/developer', '6237ba0c-73ba-4c02-8a74-c541c20f7212', '{"aws","code assistant","cloud","integration"}', '{"type": "Freemium"}', 'approved', 95, 29, false),
+('55555555-5555-5555-5555-555555555556', 'Replit Agent', 'replit-agent', 'AI coding agent within Replit''s collaborative development environment', 'https://replit.com', '6237ba0c-73ba-4c02-8a74-c541c20f7212', '{"collaborative","ai agent","browser ide","deployment"}', '{"type": "Freemium", "starts_at": "$20/mo"}', 'approved', 140, 42, false)
+ON CONFLICT (slug) DO UPDATE SET name = EXCLUDED.name, description = EXCLUDED.description, website_url = EXCLUDED.website_url, pricing = EXCLUDED.pricing;;

@@ -49,12 +49,6 @@ export default function Header() {
             >
               Browse Tools
             </Link>
-            <Link 
-              href="/pricing" 
-              className={`hover:text-blue-600 transition ${isActive('/pricing') ? 'text-blue-600 font-semibold' : ''}`}
-            >
-              Pricing
-            </Link>
           </nav>
 
           {/* User Actions */}
@@ -110,13 +104,6 @@ export default function Header() {
               onClick={() => setIsMenuOpen(false)}
             >
               Browse Tools
-            </Link>
-            <Link 
-              href="/pricing" 
-              className={`block py-2 hover:text-blue-600 transition ${isActive('/pricing') ? 'text-blue-600 font-semibold' : ''}`}
-              onClick={() => setIsMenuOpen(false)}
-            >
-              Pricing
             </Link>
             {user ? (
               <>

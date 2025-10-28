@@ -156,22 +156,6 @@ export default function DashboardPage() {
             </Link>
           )}
         </div>
-
-        {/* Upgrade CTA for free users */}
-        {profile?.subscription_tier === 'free' && (
-          <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 text-white">
-            <h2 className="text-2xl font-bold mb-2">Upgrade to Premium</h2>
-            <p className="text-blue-100 mb-4">
-              Get access to premium tutorials, AI recommendations, tool comparisons, and more!
-            </p>
-            <Link
-              href="/pricing"
-              className="inline-block px-6 py-3 bg-white text-blue-600 rounded-lg font-semibold hover:bg-gray-100 transition"
-            >
-              View Plans
-            </Link>
-          </div>
-        )}
       </div>
     </div>
   )

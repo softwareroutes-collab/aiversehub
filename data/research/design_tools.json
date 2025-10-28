@@ -1,0 +1,219 @@
+{
+  "metadata": {
+    "research_date": "2025-10-28",
+    "total_tools": 14,
+    "description": "Comprehensive research on top AI design tools with detailed information including features, pricing, and official resources"
+  },
+  "tools": [
+    {
+      "id": 1,
+      "name": "Canva Visual Suite",
+      "description": "An AI-powered workspace designed for individuals and teams to design, plan, and create a wide range of visual content.",
+      "website_url": "https://www.canva.com",
+      "key_features": [
+        "AI image generation",
+        "AI video generation",
+        "Magic Write AI text",
+        "AI assistant",
+        "Magic Resize"
+      ],
+      "pricing_model": "Freemium (Free, Pro, Teams, Enterprise tiers)",
+      "logo_url": "https://www.canva.com/favicon.ico"
+    },
+    {
+      "id": 2,
+      "name": "Adobe Firefly",
+      "description": "A generative AI solution for creatives, offering tools for image, video, audio, and vector graphic creation.",
+      "website_url": "https://www.adobe.com/products/firefly.html",
+      "key_features": [
+        "Image generation",
+        "Video generation",
+        "Audio generation",
+        "Vector graphics",
+        "Firefly Boards"
+      ],
+      "pricing_model": "Free (integrated with Creative Cloud)",
+      "logo_url": "https://www.adobe.com/cc-shared/assets/img/product-icons/svg/firefly-80.svg"
+    },
+    {
+      "id": 3,
+      "name": "Figma AI",
+      "description": "A collaborative design platform with AI features that enable instant UI mockups and automatic prototype generation.",
+      "website_url": "https://www.figma.com",
+      "key_features": [
+        "UI generation",
+        "Prototype generation",
+        "Prompt-to-code",
+        "AI app building",
+        "AI website building"
+      ],
+      "pricing_model": "Freemium (Free Starter, Professional, Organization, Enterprise plans)",
+      "logo_url": "https://cdn.sanity.io/images/599r6htc/regionalized/af397d4468a4ad139e2603bf947e90075bedef91-375x188.svg"
+    },
+    {
+      "id": 4,
+      "name": "Uizard",
+      "description": "An AI-powered UI design platform that enables users to turn product ideas into concepts, wireframes, and prototypes instantly.",
+      "website_url": "https://uizard.io",
+      "key_features": [
+        "Autodesigner generation",
+        "Screenshot scanner",
+        "Wireframe scanner",
+        "AI prototype generation",
+        "AI theme generation"
+      ],
+      "pricing_model": "Freemium (Free tier available with paid plans)",
+      "logo_url": "https://uizard.io/static/e91b62b74e07401383cbf5e31a278c63/35df51d5b508120a6ccc50527b95a0eeba53aa41-24x24.svg"
+    },
+    {
+      "id": 5,
+      "name": "Galileo AI",
+      "description": "An AI-powered UI design tool that transforms text descriptions and images into editable user interface designs with remarkable speed.",
+      "website_url": "https://usegalileo.ai",
+      "key_features": [
+        "Text-to-UI generation",
+        "Image-to-UI conversion",
+        "Figma exports",
+        "Web & mobile designs",
+        "Editable designs"
+      ],
+      "pricing_model": "Freemium (Free: 10 designs/month, Standard: $19/month, Pro: $39/month, Enterprise: Custom)",
+      "logo_url": null
+    },
+    {
+      "id": 6,
+      "name": "Framer AI",
+      "description": "A no-code website builder that uses AI to generate site layouts and advanced components in seconds.",
+      "website_url": "https://www.framer.com",
+      "key_features": [
+        "Site layout generation",
+        "Component generation",
+        "Wireframer",
+        "Blog templates",
+        "Advanced animations"
+      ],
+      "pricing_model": "Freemium (Free tier available with paid plans)",
+      "logo_url": null
+    },
+    {
+      "id": 7,
+      "name": "Looka",
+      "description": "An AI-powered platform designed to help entrepreneurs create logos and complete brand identities easily.",
+      "website_url": "https://looka.com",
+      "key_features": [
+        "AI logo design",
+        "Brand identity creation",
+        "Graphic design automation",
+        "Custom logo mockups",
+        "Brand Kit marketing materials"
+      ],
+      "pricing_model": "Freemium (Get started for free with paid packages)",
+      "logo_url": "https://looka.com/wp-content/themes/looka/images/logos/looka_logo_black.svg"
+    },
+    {
+      "id": 8,
+      "name": "Designs.ai",
+      "description": "An all-in-one suite of AI-powered creative tools designed to transform ideas into successful marketing assets.",
+      "website_url": "https://designs.ai",
+      "key_features": [
+        "AI chat",
+        "AI image generator",
+        "AI video generator",
+        "AI writer",
+        "AI logo maker"
+      ],
+      "pricing_model": "Freemium (Free with 7-day trial, Basic, Pro, Enterprise tiers)",
+      "logo_url": "https://assets.designs.ai/images/dsai-logo/default.png"
+    },
+    {
+      "id": 9,
+      "name": "Midjourney",
+      "description": "An independent research lab's AI tool for exploring new mediums of thought and expanding imaginative powers through image generation.",
+      "website_url": "https://www.midjourney.com",
+      "key_features": [
+        "Text-to-image generation",
+        "High-quality artwork",
+        "Style variations",
+        "Creative exploration",
+        "Discord integration"
+      ],
+      "pricing_model": "Subscription (Basic: $10/month, Standard: $30/month, Pro: $60/month)",
+      "logo_url": null
+    },
+    {
+      "id": 10,
+      "name": "DALL-E 3",
+      "description": "An advanced AI model capable of generating high-quality images from simple or detailed text prompts, integrated with ChatGPT.",
+      "website_url": "https://openai.com/dall-e-3",
+      "key_features": [
+        "Text-to-image generation",
+        "ChatGPT integration",
+        "Safety mitigations",
+        "Creative control",
+        "Prompt refinement"
+      ],
+      "pricing_model": "Available via ChatGPT Plus ($20/month) or API pricing",
+      "logo_url": null
+    },
+    {
+      "id": 11,
+      "name": "Adobe Express",
+      "description": "A quick and easy app to create on-brand content, including social posts, images, and videos with AI-powered features.",
+      "website_url": "https://www.adobe.com/express/",
+      "key_features": [
+        "Generative AI",
+        "Commercially safe content",
+        "Brand kits",
+        "Social media templates",
+        "Video editing"
+      ],
+      "pricing_model": "Freemium (Free with 30-day trial for Premium)",
+      "logo_url": "https://www.adobe.com/express/code/icons/adobe-express-logo.svg"
+    },
+    {
+      "id": 12,
+      "name": "Khroma",
+      "description": "An AI-powered color tool for designers that learns user preferences to generate, search, and save limitless personalized color palettes.",
+      "website_url": "https://www.khroma.co",
+      "key_features": [
+        "Personalized algorithm",
+        "Infinite color combinations",
+        "Smart search & filter",
+        "WCAG accessibility rating",
+        "Human-made palette learning"
+      ],
+      "pricing_model": "Free",
+      "logo_url": "https://www.khroma.co/assets/images/wordmark.svg"
+    },
+    {
+      "id": 13,
+      "name": "UXPin AI",
+      "description": "An AI-powered prototyping tool that allows designers to generate code-backed layouts and UI components using AI.",
+      "website_url": "https://www.uxpin.com",
+      "key_features": [
+        "AI Component Creator",
+        "Prompt-based UI generation",
+        "OpenAI/Claude integration",
+        "Auto-generated layouts",
+        "Code-backed designs"
+      ],
+      "pricing_model": "Paid plans available (see pricing page)",
+      "logo_url": "https://www.uxpin.com/images/uxpin-logo-new.svg"
+    },
+    {
+      "id": 14,
+      "name": "Luminar Neo",
+      "description": "A powerful, next-generation photo editing software featuring cutting-edge AI technologies for professional results with ease.",
+      "website_url": "https://skylum.com/luminar",
+      "key_features": [
+        "Enhance AI",
+        "GenErase",
+        "Sky AI",
+        "Supersharp AI",
+        "Structure AI"
+      ],
+      "pricing_model": "Subscription or Lifetime license (up to 77% discount available)",
+      "logo_url": "https://media.macphun.com/img/uploads/uploads/skylum/svg/luminar-neo.svg"
+    }
+  ]
+}

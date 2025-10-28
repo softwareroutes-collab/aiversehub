@@ -1,0 +1,380 @@
+{
+  "metadata": {
+    "total_tools": 17,
+    "last_updated": "2025-10-28",
+    "description": "Comprehensive list of top AI image generation tools with detailed information"
+  },
+  "tools": [
+    {
+      "name": "Midjourney",
+      "description": "An independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species through AI image generation.",
+      "website": "https://www.midjourney.com/",
+      "features": [
+        "Artistic AI image generation",
+        "Discord-based interface",
+        "Photorealistic and stylized outputs",
+        "Community galleries",
+        "Commercial usage rights"
+      ],
+      "pricing": "paid",
+      "pricing_details": {
+        "free_tier": false,
+        "plans": [
+          {
+            "name": "Basic",
+            "price": "$10/month ($8/month annual)",
+            "features": ["3.3 hr/month Fast GPU", "General Commercial Terms"]
+          },
+          {
+            "name": "Standard",
+            "price": "$30/month ($24/month annual)",
+            "features": ["15 hr/month Fast GPU", "Unlimited Relax mode", "General Commercial Terms"]
+          },
+          {
+            "name": "Pro",
+            "price": "$60/month ($48/month annual)",
+            "features": ["30 hr/month Fast GPU", "Unlimited Relax mode", "Stealth Mode", "General Commercial Terms"]
+          },
+          {
+            "name": "Mega",
+            "price": "$120/month ($96/month annual)",
+            "features": ["60 hr/month Fast GPU", "Unlimited Relax mode", "Stealth Mode", "General Commercial Terms"]
+          }
+        ]
+      },
+      "logo_url": "https://www.midjourney.com/apple-touch-icon.png"
+    },
+    {
+      "name": "DALL-E 3",
+      "description": "OpenAI's powerful text-to-image model that creates images from natural language descriptions with high accuracy and detail.",
+      "website": "https://openai.com/index/dall-e/",
+      "features": [
+        "Text-to-image generation",
+        "GPT-4o integration",
+        "High-quality photorealistic images",
+        "Contextual detail inference",
+        "Advanced prompt understanding"
+      ],
+      "pricing": "paid",
+      "pricing_details": {
+        "free_tier": false,
+        "access": "Available through ChatGPT Plus, Enterprise, or OpenAI API",
+        "chatgpt_plus": "$20/month"
+      },
+      "logo_url": "https://openai.com/favicon.ico"
+    },
+    {
+      "name": "Stable Diffusion",
+      "description": "An open-source deep learning text-to-image model from Stability AI that generates high-quality images with complete creative control.",
+      "website": "https://stability.ai/",
+      "features": [
+        "Open-source models",
+        "Self-hosting options",
+        "API integration",
+        "Enterprise-grade customization",
+        "Multimodal generation"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "open_source": "Free to self-host",
+        "dream_studio": "Free trial available",
+        "api_pricing": "Pay-as-you-go",
+        "enterprise": "Custom pricing"
+      },
+      "logo_url": "https://stability.ai/favicon.ico"
+    },
+    {
+      "name": "Leonardo AI",
+      "description": "A generative AI platform offering production-quality visual assets with unprecedented speed, style-consistency, and a comprehensive suite of creative tools.",
+      "website": "https://leonardo.ai/",
+      "features": [
+        "Image and video generation",
+        "AI Canvas editor",
+        "3D texture generation",
+        "Custom model training",
+        "Flow State rapid ideation"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "plans": [
+          {
+            "name": "Free",
+            "price": "$0",
+            "features": ["150 daily tokens", "Public generations"]
+          },
+          {
+            "name": "Apprentice",
+            "price": "$12/month ($10/month annual)",
+            "features": ["8,500 monthly tokens", "Private generations", "10 model trainings"]
+          },
+          {
+            "name": "Artisan Unlimited",
+            "price": "$30/month ($24/month annual)",
+            "features": ["25,000 monthly tokens", "Unlimited relaxed images", "20 model trainings"]
+          },
+          {
+            "name": "Maestro Unlimited",
+            "price": "$60/month ($48/month annual)",
+            "features": ["60,000 monthly tokens", "Unlimited relaxed images & videos", "50 model trainings"]
+          }
+        ]
+      },
+      "logo_url": "https://leonardo.ai/favicon.ico"
+    },
+    {
+      "name": "Ideogram",
+      "description": "An AI image generator specializing in industry-leading text rendering capabilities and photorealistic image generation with style reference features.",
+      "website": "https://ideogram.ai/",
+      "features": [
+        "Superior text rendering in images",
+        "Photorealistic generation",
+        "Style reference controls",
+        "Character consistency",
+        "Logo and design creation"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "note": "Pricing tiers available on website"
+      },
+      "logo_url": "https://ideogram.ai/assets/image/ideogram-logo.png"
+    },
+    {
+      "name": "Adobe Firefly",
+      "description": "Adobe's commercially-safe generative AI suite for creatives, enabling the creation of images, video, audio, and vector graphics with seamless Creative Cloud integration.",
+      "website": "https://www.adobe.com/products/firefly.html",
+      "features": [
+        "Text-to-image generation",
+        "Generative Fill and Expand",
+        "Creative Cloud integration",
+        "Commercially safe models",
+        "Multiple output formats"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "standalone": "Free with limitations",
+        "creative_cloud": "Included with Creative Cloud subscriptions",
+        "note": "Full features available with Firefly or Creative Cloud plans"
+      },
+      "logo_url": "https://www.adobe.com/etc.clientlibs/globalnav/clientlibs/base/resources/images/firefly_app_RGB.svg"
+    },
+    {
+      "name": "Flux AI",
+      "description": "Black Forest Labs' frontier AI research models for visual generation with state-of-the-art image quality, speed, and precise creative control.",
+      "website": "https://bfl.ai/",
+      "features": [
+        "Generative flow matching models",
+        "Text and image prompting",
+        "API and open weights access",
+        "Minimal latency iteration",
+        "Enterprise customization"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "playground": "Free trial available",
+        "api": "Pay-as-you-go pricing",
+        "open_weights": "Licensed for self-hosting",
+        "enterprise": "Custom solutions"
+      },
+      "logo_url": "https://bfl.ai/favicon.ico"
+    },
+    {
+      "name": "Google Imagen",
+      "description": "Google DeepMind's leading text-to-image generative AI model engineered for creativity with photorealistic images and advanced typography rendering.",
+      "website": "https://deepmind.google/models/imagen/",
+      "features": [
+        "Photorealistic image generation",
+        "Advanced spelling and typography",
+        "Diverse art styles",
+        "Ultra-fast generation mode",
+        "SynthID watermarking"
+      ],
+      "pricing": "paid",
+      "pricing_details": {
+        "free_tier": false,
+        "access": "Available through Google AI Studio, Gemini API, and Vertex AI",
+        "note": "Pricing based on API usage"
+      },
+      "logo_url": "https://www.gstatic.com/lamda/images/favicon_v1_150160cddff7f294ce30.svg"
+    },
+    {
+      "name": "Canva AI Image Generator",
+      "description": "Canva's free online AI image generator that transforms text prompts into images, seamlessly integrated with design tools for presentations and social media.",
+      "website": "https://www.canva.com/ai-image-generator/",
+      "features": [
+        "Magic Media text-to-image",
+        "Multiple art styles",
+        "Integrated photo editing",
+        "Design template integration",
+        "Text-to-video generation"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "free_plan": "Limited use with basic features",
+        "canva_pro": "Unlimited generations with Pro subscription",
+        "pro_pricing": "Starts at $12.99/month"
+      },
+      "logo_url": "https://static.canva.com/web/images/favicon/favicon-192.png"
+    },
+    {
+      "name": "Runway ML",
+      "description": "A global AI research company building foundational multimodal AI models and tools for image and video generation with advanced Gen-4 technology.",
+      "website": "https://runwayml.com/",
+      "features": [
+        "Gen-4 video generation",
+        "Image-to-video transformation",
+        "Real-time editing",
+        "AI video effects",
+        "Professional film tools"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "note": "Pricing based on credits and generation time"
+      },
+      "logo_url": "https://runwayml.com/favicon.ico"
+    },
+    {
+      "name": "Artbreeder",
+      "description": "A collaborative AI-powered platform for creating and remixing characters, artworks, and images through unique genetic mixing and editing interfaces.",
+      "website": "https://www.artbreeder.com/",
+      "features": [
+        "Image mixing and breeding",
+        "Genetic parameter editing",
+        "Collage creation",
+        "Community collaboration",
+        "14M+ user community"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "note": "Premium plans available for additional features and credits"
+      },
+      "logo_url": "https://www.artbreeder.com/favicon.ico"
+    },
+    {
+      "name": "NightCafe",
+      "description": "An AI art generator designed for creativity and fun, providing access to all the best AI models in one place with a supportive creator community.",
+      "website": "https://creator.nightcafe.studio/",
+      "features": [
+        "Multiple AI models (Flux, DALL-E 3, Stable Diffusion, Ideogram)",
+        "Daily creative challenges",
+        "Community features",
+        "Commercial use allowed",
+        "Video generation"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "free_plan": "Daily free credits, no credit card required",
+        "pro_plan": "More credits and advanced models",
+        "commercial_use": "Allowed even on free plan"
+      },
+      "logo_url": "https://creator.nightcafe.studio/apple-touch-icon.png"
+    },
+    {
+      "name": "Craiyon",
+      "description": "A free AI image generator that transforms text descriptions into unique images in seconds, formerly known as DALL·E mini.",
+      "website": "https://www.craiyon.com/en",
+      "features": [
+        "Free unlimited generation",
+        "No login required",
+        "Multiple quality tiers",
+        "Style presets (Photo, Illustration, Vector)",
+        "Commercial use allowed"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "free_plan": "Unlimited base quality images with watermarks",
+        "supporter_plan": "Pro quality credits, no watermarks, priority generation",
+        "professional_plan": "More credits, private generation, fastest priority"
+      },
+      "logo_url": "https://www.craiyon.com/favicon.ico"
+    },
+    {
+      "name": "DreamStudio",
+      "description": "Stability AI's official application for creative professionals, offering enterprise-grade AI image generation with Stable Diffusion models.",
+      "website": "https://dreamstudio.ai/",
+      "features": [
+        "Stable Diffusion models",
+        "Professional workflows",
+        "Advanced customization",
+        "Enterprise-grade features",
+        "API integration"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "free_trial": "Available",
+        "pay_as_you_go": "Credit-based system"
+      },
+      "logo_url": "https://stability.ai/favicon.ico"
+    },
+    {
+      "name": "Playground AI",
+      "description": "A free AI design tool for creating custom designs and graphics with powerful AI image generation capabilities and pre-designed templates.",
+      "website": "https://playground.com/",
+      "features": [
+        "AI image generation",
+        "Design templates",
+        "Multiple aspect ratios",
+        "Real-time editing",
+        "Logo and social media creation"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "free_plan": "120 images every 3 hours",
+        "premium_plan": "Faster generation, premium designs, advanced models"
+      },
+      "logo_url": "https://playground.com/favicon.ico"
+    },
+    {
+      "name": "Bing Image Creator",
+      "description": "Microsoft's free AI-powered image generator that transforms text and uploaded images into stunning visuals using GPT-4o and DALL-E 3 models.",
+      "website": "https://www.bing.com/images/create",
+      "features": [
+        "GPT-4o and DALL-E 3 models",
+        "Free unlimited standard generation",
+        "Fast mode with boosts",
+        "Microsoft Rewards integration",
+        "AI video creation (mobile)"
+      ],
+      "pricing": "free",
+      "pricing_details": {
+        "free_tier": true,
+        "cost": "Completely free",
+        "fast_mode": "10 free fast creations per hour",
+        "standard_mode": "Unlimited slow generations",
+        "boosts": "Earn through Microsoft Rewards"
+      },
+      "logo_url": "https://www.bing.com/favicon.ico"
+    },
+    {
+      "name": "Freepik AI Image Generator",
+      "description": "A powerful text-to-image tool integrated with the Freepik AI Suite, offering access to cutting-edge AI models and seamless creative workflow automation.",
+      "website": "https://www.freepik.com/ai/image-generator",
+      "features": [
+        "Multiple AI models (Google Imagen, Flux, Ideogram, GPT)",
+        "Visual consistency tools",
+        "All-in-one editing suite",
+        "API for automation",
+        "Commercial use licensing"
+      ],
+      "pricing": "freemium",
+      "pricing_details": {
+        "free_tier": true,
+        "free_plan": "Up to 20 free images per day",
+        "premium_plus": "$24.50/month (annual) - Unlimited generation",
+        "pro": "$158.33/month (annual) - Advanced features, merchandising license"
+      },
+      "logo_url": "https://www.freepik.com/favicon.ico"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "research_date": "2025-10-28",
+  "total_tools": 13,
+  "tools": [
+    {
+      "name": "Runway ML",
+      "description": "AI image and video generator with foundational AI research models for creating multimodal simulators and professional video editing.",
+      "website": "https://runwayml.com/",
+      "key_features": [
+        "Text-to-video generation (Gen-4)",
+        "Video editing with chat interface",
+        "Image generation and editing",
+        "Advanced video effects and transformations",
+        "Multimodal AI simulators"
+      ],
+      "pricing_model": "Freemium: Free plan available, Standard $12/month, Pro $28/month, Unlimited $76/month (billed annually)",
+      "logo_url": null
+    },
+    {
+      "name": "Pika",
+      "description": "An idea-to-video platform that transforms creative concepts into dynamic video content with AI effects and editing tools.",
+      "website": "https://pika.art/",
+      "key_features": [
+        "Text-to-video generation",
+        "Image-to-video conversion",
+        "Scene ingredients and effects",
+        "Video editing tools",
+        "Multiple video models (Pika 1.0, 1.5, 2.x)"
+      ],
+      "pricing_model": "Freemium: Free plan with 300 credits, Basic $8/month (80 monthly credits), Standard $28/month, Pro $76/month",
+      "logo_url": null
+    },
+    {
+      "name": "HeyGen",
+      "description": "AI video generator that creates complete videos from text, image, or audio with lifelike avatars and voiceovers in 175+ languages.",
+      "website": "https://www.heygen.com/",
+      "key_features": [
+        "AI avatar generation (1000+ stock avatars)",
+        "Text-to-video with AI voices",
+        "Video translation (175+ languages)",
+        "Custom avatar creation",
+        "Studio editor for video customization"
+      ],
+      "pricing_model": "Freemium: Free plan (3 videos/month), Creator $29/month ($24/month annually), Business and Enterprise plans available",
+      "logo_url": "https://cdn.sanity.io/images/pdhqcmb1/production/a9a7eb46c320a83bbff2d836d0313e62a10e5e79-282x197.png"
+    },
+    {
+      "name": "Synthesia",
+      "description": "The #1 AI video platform for business that creates studio-quality videos with AI avatars and voiceovers in 140+ languages.",
+      "website": "https://www.synthesia.io/",
+      "key_features": [
+        "240+ AI avatars with personal avatar creation",
+        "140+ languages and voices",
+        "AI dubbing and video translation",
+        "Screen recorder and AI video assistant",
+        "Enterprise collaboration tools"
+      ],
+      "pricing_model": "Freemium: Free plan (3 min/month), Starter $18/month, Creator $89/month, Enterprise custom pricing (billed annually)",
+      "logo_url": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/65eae689ace95f5017dc17a0_Logo-main.svg"
+    },
+    {
+      "name": "D-ID",
+      "description": "AI-generated video creation platform with visual AI agents and speaking portrait technology for personalized digital people at scale.",
+      "website": "https://www.d-id.com/",
+      "key_features": [
+        "Visual AI agents (conversational AI)",
+        "Photo-to-video animation",
+        "Video translation and campaigns",
+        "Real-time streaming animation",
+        "Speaking portrait technology"
+      ],
+      "pricing_model": "Freemium: Free trial, Lite $4.70/month, Pro $16/month, Advanced $108/month, Enterprise custom pricing (Studio plans)",
+      "logo_url": "https://www.d-id.com/wp-content/uploads/2023/11/d-id-logo.svg"
+    },
+    {
+      "name": "Pictory",
+      "description": "AI text-to-video generator that transforms scripts, blogs, and prompts into professional-quality videos with automated editing and voiceovers.",
+      "website": "https://pictory.ai/",
+      "key_features": [
+        "Text-to-video conversion",
+        "Script and blog to video",
+        "Auto-captions and subtitles",
+        "Video highlights creation",
+        "AI voiceovers and music"
+      ],
+      "pricing_model": "Paid plans: Starter $19/month (200 video minutes), Professional $49/month, 7-day free trial available",
+      "logo_url": null
+    },
+    {
+      "name": "InVideo AI",
+      "description": "Create videos from prompts, articles, or URLs with AI-powered generation featuring avatars, voice cloning, and multilingual support.",
+      "website": "https://invideo.io/",
+      "key_features": [
+        "AI video generator from text/prompts",
+        "Sora 2 and Veo 3.1 integration",
+        "AI avatars and voice cloning",
+        "Video translator (190 countries)",
+        "AI subtitle generator"
+      ],
+      "pricing_model": "Freemium: Free plan (10 mins/week with watermark), Plus $28/month, Max $50/month, Generative plans available",
+      "logo_url": "https://web-assets.invideo.io/iv-pro-landing-pages/prod/home/iv.svg"
+    },
+    {
+      "name": "Descript",
+      "description": "AI-powered video and podcast editor that allows text-based editing with advanced AI features for content creation.",
+      "website": "https://www.descript.com/",
+      "key_features": [
+        "Text-based video editing",
+        "AI speech and voice cloning",
+        "Studio Sound (audio enhancement)",
+        "Underlord AI assistant",
+        "Screen recorder and transcription"
+      ],
+      "pricing_model": "Freemium: Free $0 (1 hour/month), Hobbyist $16/month, Creator $24/month (most popular), Pro plans available",
+      "logo_url": "https://descript-website.vercel.app/images/descript-logo.svg"
+    },
+    {
+      "name": "Luma Dream Machine",
+      "description": "AI-powered image and video creation platform with natural language understanding and advanced physics simulations.",
+      "website": "https://lumalabs.ai/dream-machine",
+      "key_features": [
+        "Photon image model (8x efficiency)",
+        "Ray3 video model with HDR",
+        "Character consistency across scenes",
+        "Visual reference and remix",
+        "Natural language editing"
+      ],
+      "pricing_model": "Credit-based system: Free credits available, Plus and Pro subscription plans (converted to credit-based pricing)",
+      "logo_url": "https://static.cdn-luma.com/files/dm-landing/luma.svg"
+    },
+    {
+      "name": "Kling AI",
+      "description": "Next-generation AI creative studio for video generation with fluid motion and realistic physics simulation.",
+      "website": "https://klingai.com/",
+      "key_features": [
+        "Text-to-video generation",
+        "Image-to-video conversion",
+        "1080p video quality (up to 2 minutes)",
+        "Realistic physics simulation",
+        "Sports and motion scenes"
+      ],
+      "pricing_model": "Information not publicly available on website",
+      "logo_url": null
+    },
+    {
+      "name": "Google Veo",
+      "description": "Google DeepMind's state-of-the-art video generation model (Veo 3.1) with native audio generation and expanded creative controls.",
+      "website": "https://deepmind.google/technologies/veo/",
+      "key_features": [
+        "Native audio generation (sound effects, dialogue)",
+        "Camera and motion controls",
+        "Character consistency and controls",
+        "Style matching and outpainting",
+        "Object addition/removal with realistic physics"
+      ],
+      "pricing_model": "Available through Google platforms: Gemini App, Flow (Google Labs), Google AI Studio, Vertex AI Studio",
+      "logo_url": null
+    },
+    {
+      "name": "FlexClip",
+      "description": "Online video editor with comprehensive AI tools for creating videos from text, images, and URLs without editing skills.",
+      "website": "https://www.flexclip.com/",
+      "key_features": [
+        "AI video generator from prompts/articles",
+        "6000+ templates and 4M+ media assets",
+        "AI text-to-speech and voice cloning",
+        "Auto subtitle and translation",
+        "AI background remover"
+      ],
+      "pricing_model": "Freemium: Free plan available, paid plans with pricing details on website, supports up to 4K export",
+      "logo_url": "https://resource.flexclip.com/pages/header/logo.svg"
+    },
+    {
+      "name": "Colossyan Creator",
+      "description": "AI video generator platform that converts documents, presentations, and scripts into training videos using AI avatars and voices.",
+      "website": "https://www.colossyan.com/",
+      "key_features": [
+        "PDF and PowerPoint to video conversion",
+        "600+ AI voices in 80+ languages",
+        "Custom AI avatar creation",
+        "Auto translation with region-specific voices",
+        "SCORM export for LMS integration"
+      ],
+      "pricing_model": "Subscription-based with tiered plans and Enterprise option, 14-day free trial (no credit card required)",
+      "logo_url": "https://cdn.prod.website-files.com/6230cb61285b0d10e5c13daa/66d1a35a9f7d62b60959df89_Group%2015531.svg"
+    }
+  ],
+  "research_notes": {
+    "methodology": "Data collected from official websites and verified through multiple sources",
+    "timestamp": "2025-10-28T13:38:15Z",
+    "source_types": [
+      "Official company websites",
+      "Pricing pages",
+      "Feature documentation",
+      "Web search results"
+    ],
+    "limitations": [
+      "Some logo URLs were not accessible via website extraction",
+      "Kling AI pricing information not publicly available",
+      "Pictory website had access restrictions (Cloudflare challenge)",
+      "Pricing models may change; verify on official websites"
+    ]
+  }
+}

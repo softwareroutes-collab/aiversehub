@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "title": "Top AI Chatbot and Conversational Tools Research",
+    "research_date": "2025-10-28",
+    "total_tools": 14,
+    "sources": [
+      "https://zapier.com/blog/best-ai-chatbot/",
+      "https://artificialanalysis.ai/insights/chatbots-comparison",
+      "https://codefinity.com/blog/10-ChatGPT-Alternatives:-Exploring-the-Best-AI-Chatbots-of-2025",
+      "https://www.blog.darwinapps.com/blog/15-most-used-generative-ai-chatbots",
+      "Official websites of each tool"
+    ]
+  },
+  "chatbots": [
+    {
+      "name": "ChatGPT",
+      "description": "The original AI chatbot from OpenAI, designed to be easy and powerful with advanced conversational abilities across various topics.",
+      "website": "https://openai.com/chatgpt/",
+      "key_features": [
+        "Advanced reasoning with o3 model family",
+        "Deep Research for comprehensive reports",
+        "Voice conversations and image generation",
+        "Projects for document collaboration",
+        "Web search with cited sources"
+      ],
+      "pricing_model": {
+        "free": "Access to GPT-4o mini with basic features",
+        "plus": "$20/month - Higher capacity and advanced models",
+        "pro": "$200/month - Unlimited access for heavy users",
+        "team": "$30/user/month (or $25/user/month annually)",
+        "enterprise": "~$60/user/month (minimum 150 users)"
+      },
+      "logo_url": "https://images.ctfassets.net/lzny33ho1g45/4XLgdA3mHCOlX1RpahZOtV/b551405f655cb3f0ba9dc44d3ead135f/Screen_Shot_2025-03-04_at_10.01.06_AM.png",
+      "market_share": "60.5% (July 2025)",
+      "monthly_active_users": "~800 million weekly users"
+    },
+    {
+      "name": "Claude",
+      "description": "Anthropic's AI chatbot built on constitutional AI principles, known for empathetic responses and a 200,000 token context window.",
+      "website": "https://claude.ai/",
+      "key_features": [
+        "Exceptional reasoning and natural responses",
+        "Artifacts for specialized content creation",
+        "200,000 token context window (~350 pages)",
+        "Strong focus on safety and ethics",
+        "Advanced document analysis"
+      ],
+      "pricing_model": {
+        "free": "Basic access with limited usage (~20 searches daily)",
+        "pro": "$20/month - 5x more usage",
+        "team": "$25-30/month per user (minimum 5 members)",
+        "enterprise": "Custom pricing with enhanced security"
+      },
+      "logo_url": "https://images.ctfassets.net/lzny33ho1g45/5oBOxWf3cWzbl7SU01wa0g/0bb9092ad1519e9a3ceb75061bb6e1b2/image9.png",
+      "market_share": null,
+      "monthly_active_users": "18.9 million"
+    },
+    {
+      "name": "Google Gemini",
+      "description": "Google's multimodal AI assistant with deep integration across Google's ecosystem, supporting text, images, audio, and video.",
+      "website": "https://gemini.google.com/",
+      "key_features": [
+        "1 million token context window (~700 pages)",
+        "Deep Research analyzing hundreds of sources",
+        "Native Google Workspace integration",
+        "Multimodal understanding across formats",
+        "Video generation with Veo 3"
+      ],
+      "pricing_model": {
+        "free": "Access to Gemini 2.5 Flash with basic capabilities",
+        "pro": "$20/month - Gemini 2.5 Pro, Deep Research, 2TB storage",
+        "ultra": "$30/month - Advanced features including video generation, 30TB storage"
+      },
+      "logo_url": "https://images.ctfassets.net/lzny33ho1g45/1VThD8DNzIsJO6ewiBIoeo/9c692c44d7474602244080af9bc982fd/Screen_Shot_2025-03-04_at_10.07.09_AM.png",
+      "market_share": "13.5%",
+      "monthly_active_users": "~400 million (Google I/O 2025 report)"
+    },
+    {
+      "name": "Perplexity AI",
+      "description": "An AI-powered answer engine focused on research and information gathering with citation-backed responses.",
+      "website": "https://www.perplexity.ai/",
+      "key_features": [
+        "Research-focused with direct citations",
+        "Pro Search for guided exploration",
+        "Multi-model access (GPT-4, Claude, Gemini)",
+        "Domain-specific filtering",
+        "Shareable research spaces"
+      ],
+      "pricing_model": {
+        "free": "Unlimited quick searches",
+        "pro": "$20/month - Advanced search and features",
+        "enterprise_pro": "$40/month per seat",
+        "max": "$200/month for power users"
+      },
+      "logo_url": "https://images.ctfassets.net/lzny33ho1g45/2sPbAIt8z0szTZH1Xt0Qcx/5db870499acf27182a369c1ea6bdd32f/Screen_Shot_2025-03-04_at_10.22.05_AM.png",
+      "market_share": "6.2% (AI search market)",
+      "monthly_active_users": "22 million"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "description": "Microsoft's AI companion powered by GPT-4o, deeply integrated into Microsoft 365 apps for productivity enhancement.",
+      "website": "https://copilot.microsoft.com/",
+      "key_features": [
+        "Native integration in Word, Excel, PowerPoint, Outlook, Teams",
+        "Voice conversations in 40+ languages",
+        "Copilot Pages for brainstorming",
+        "Microsoft Graph data connectivity",
+        "Web search with current information"
+      ],
+      "pricing_model": {
+        "free": "Basic Copilot Chat with limited functionality",
+        "microsoft_365_copilot": "$30/user/month with annual commitment (requires Microsoft 365 subscription)"
+      },
+      "logo_url": "https://copilot.microsoft.com/static/cmc/assets/october-moment-icon-CapwGCOT.webp",
+      "market_share": "14.3%",
+      "monthly_active_users": "Nearly 70% of Fortune 500 companies implemented by late 2024"
+    },
+    {
+      "name": "Meta AI",
+      "description": "Meta's AI assistant powered by Llama models, integrated into Facebook, Instagram, and WhatsApp with free image generation.",
+      "website": "https://www.meta.ai/",
+      "key_features": [
+        "Integrated in WhatsApp, Instagram, Facebook",
+        "Free image generation and animation",
+        "Natural voice conversations with celebrity voices",
+        "Real-time translation",
+        "Personalized responses with memory"
+      ],
+      "pricing_model": {
+        "free": "Completely free across all platforms"
+      },
+      "logo_url": "https://images.ctfassets.net/lzny33ho1g45/4NhEZLeHuLwcCheJbxWTXy/61bbb08a3cb6edbcce612025b0ccd659/Screen_Shot_2025-03-04_at_10.04.20_AM.jpg",
+      "market_share": null,
+      "monthly_active_users": "1 billion across apps"
+    },
+    {
+      "name": "Character.AI",
+      "description": "A unique AI platform focused on personality-driven interactions and role-play experiences with custom characters.",
+      "website": "https://character.ai/",
+      "key_features": [
+        "Custom character creation and personalities",
+        "Emotional and story-driven dialogue",
+        "Role-play and simulation capabilities",
+        "Image generation support",
+        "Creative storytelling focus"
+      ],
+      "pricing_model": {
+        "free": "Free with basic features",
+        "premium": "$9.99-20/month - Faster responses and early access"
+      },
+      "logo_url": null,
+      "market_share": null,
+      "monthly_active_users": null
+    },
+    {
+      "name": "Poe",
+      "description": "An AI model aggregator platform providing access to 70+ AI models from leading companies in one interface.",
+      "website": "https://poe.com/",
+      "key_features": [
+        "Access to 70+ AI models (GPT-5, Claude, DeepSeek, etc.)",
+        "Multi-bot chat for comparing responses",
+        "Custom bot creation without coding",
+        "Image generation with DALL-E 3 and Stable Diffusion",
+        "Bot monetization platform"
+      ],
+      "pricing_model": {
+        "free": "100 messages/day with limited premium access",
+        "monthly": "$19.99/month - Unlimited access to all models",
+        "annual": "$199.99/year ($16.67/month)"
+      },
+      "logo_url": "https://cdn.cookielaw.org/logos/131f885a-220f-4530-aede-ce0cd061979b/018f7898-c469-783c-be5d-cc66f532f08d/c36adce0-012b-4b59-b51f-703e7f2fd9fb/Poe_FullLogo_Color_OverWhite_H.png",
+      "market_share": null,
+      "monthly_active_users": "Millions (exact number undisclosed)"
+    },
+    {
+      "name": "Pi",
+      "description": "Inflection AI's personal AI chatbot focused on emotional well-being and engaging, supportive conversations.",
+      "website": "https://pi.ai/",
+      "key_features": [
+        "Engaging and supportive personality",
+        "SupportPi mode for emotional discussions",
+        "Conversation history and text check-ins",
+        "Minimalistic design with animations",
+        "Personal well-being focus"
+      ],
+      "pricing_model": {
+        "free": "Free to use"
+      },
+      "logo_url": "https://images.ctfassets.net/lzny33ho1g45/WMn0f9hTwBjuvQWmrpjmu/e226f8c8a86bd2423aaba96dfde188e3/Screen_Shot_2025-03-04_at_10.25.56_AM.jpg",
+      "market_share": null,
+      "monthly_active_users": null
+    },
+    {
+      "name": "You.com",
+      "description": "An AI productivity tool with access to 21 AI models, combining search with multi-model AI capabilities and citations.",
+      "website": "https://you.com/",
+      "key_features": [
+        "Access to 21 AI models (GPT-4o, Claude, Llama, Gemini)",
+        "Auto Mode for optimal model selection",
+        "Real-time web access with citations",
+        "Custom assistants and source focusing",
+        "Enterprise API platform"
+      ],
+      "pricing_model": {
+        "free": "Limited features for individual users",
+        "premium": "$15/month (annual) or $20/month",
+        "team": "Custom pricing",
+        "api": "Free trials to enterprise options"
+      },
+      "logo_url": "https://cdn.prod.website-files.com/687f2dca0cbe61df74670d33/68875d14d96df21e165c597b_footer-logo.webp",
+      "market_share": null,
+      "monthly_active_users": "1 billion+ queries since launch"
+    },
+    {
+      "name": "HuggingChat",
+      "description": "An open-source AI chatbot from Hugging Face providing access to multiple open-source models completely free.",
+      "website": "https://huggingface.co/chat",
+      "key_features": [
+        "Open-source and completely free",
+        "Multiple model options (Llama, Mistral, Mixtral, DeepSeek)",
+        "Custom assistants for specialized tasks",
+        "Image and document upload support",
+        "Web search integration"
+      ],
+      "pricing_model": {
+        "free": "Completely free with no hidden charges"
+      },
+      "logo_url": "https://huggingface.co/chat/huggingchat/logo.svg",
+      "market_share": null,
+      "monthly_active_users": null
+    },
+    {
+      "name": "Le Chat Mistral",
+      "description": "French startup Mistral's chatbot offering concise responses with high-quality models and code interpretation.",
+      "website": "https://chat.mistral.ai/",
+      "key_features": [
+        "Concise, to-the-point responses",
+        "Canvas and Code Interpreter for apps",
+        "High-quality image generation",
+        "Image understanding capabilities",
+        "Le Platforme for advanced features"
+      ],
+      "pricing_model": {
+        "free": "Free to use",
+        "pro": "$15/month"
+      },
+      "logo_url": "https://images.ctfassets.net/lzny33ho1g45/5W4fBYNHyGl3047ywye1bq/515cc61513b8d17ddec1383092e1727a/image17.png",
+      "market_share": null,
+      "monthly_active_users": null
+    },
+    {
+      "name": "Grok",
+      "description": "xAI's advanced AI model with edgy personality and real-time X (Twitter) integration, featuring a 256,000 token context window.",
+      "website": "https://grok.com/",
+      "key_features": [
+        "Edgy, humorous, and sarcastic personality",
+        "Real-time X (Twitter) integration",
+        "256,000 token context window",
+        "Image generation and handling",
+        "DeepSearch for web information"
+      ],
+      "pricing_model": {
+        "free": "Basic access for all X users",
+        "x_premium": "$8/month (or $7/month annually)",
+        "x_premium_plus": "$40/month (or $32.92/month annually)",
+        "supergrok_heavy": "$300/month for most powerful version"
+      },
+      "logo_url": "https://images.ctfassets.net/lzny33ho1g45/13eBA3rbo8tIXeUcZDcRHH/23068c8f598ef871db3eac50b9dc37a9/image16.png",
+      "market_share": null,
+      "monthly_active_users": "18.8 million (June 2025)"
+    },
+    {
+      "name": "DeepSeek",
+      "description": "A Chinese AI research lab's chatbot with advanced reasoning capabilities comparable to o3, offered at significantly lower cost.",
+      "website": "https://chat.deepseek.com/",
+      "key_features": [
+        "Advanced reasoning with R1 model",
+        "128,000 token context window",
+        "Mixture-of-experts architecture",
+        "38% fewer hallucinations",
+        "Web search and document upload"
+      ],
+      "pricing_model": {
+        "free": "Free via web app",
+        "api": "$0.05 per 1M input tokens, $0.5 per 1M output tokens"
+      },
+      "logo_url": "https://images.ctfassets.net/lzny33ho1g45/1nCYhm3As6GiXz82QOCylu/5e00b9136064894d1dca8138af8c71ce/image5.png",
+      "market_share": null,
+      "monthly_active_users": "38 million (April 2025)"
+    }
+  ]
+}

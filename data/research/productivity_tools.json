@@ -1,0 +1,305 @@
+{
+  "metadata": {
+    "research_date": "2025-10-28",
+    "total_tools": 15,
+    "categories": ["AI Productivity", "Automation", "Note-taking", "Writing", "Calendar", "Project Management"]
+  },
+  "tools": [
+    {
+      "name": "Notion AI",
+      "description": "One AI workspace where teams find every answer, automate the busywork, and get projects done.",
+      "website": "https://www.notion.com/",
+      "key_features": [
+        "AI Agents",
+        "Enterprise Search",
+        "AI Meeting Notes",
+        "Flexible Workflows",
+        "Knowledge Management"
+      ],
+      "pricing_model": "Freemium with paid tiers",
+      "pricing_details": {
+        "free": "$0",
+        "plus": "$10/user/month (annually)",
+        "business": "$20/user/month (annually)",
+        "enterprise": "Custom pricing"
+      },
+      "logo_url": "https://www.notion.so/cdn-cgi/image/format=auto,width=640,quality=100/front-static/shared/icons/notion-app-icon-3d.png"
+    },
+    {
+      "name": "Zapier",
+      "description": "The most connected AI orchestration platform for automating workflows, agents, and applications across 8000+ apps.",
+      "website": "https://zapier.com/",
+      "key_features": [
+        "AI Workflows",
+        "AI Agents",
+        "AI Chatbots",
+        "8000+ App Integrations",
+        "No-Code Automation"
+      ],
+      "pricing_model": "Freemium with task-based pricing",
+      "pricing_details": {
+        "free": "$0 (100 tasks/month)",
+        "professional": "$19.99/month (annually, 750 tasks)",
+        "team": "$69/month (annually)",
+        "enterprise": "Custom pricing"
+      },
+      "logo_url": "https://cdn.zappy.app/8d67e3e6e2cc39d73ca2ef506f31a0e9.png"
+    },
+    {
+      "name": "Make",
+      "description": "Visual-first platform for no-code automation and AI agents with real-time workflow orchestration.",
+      "website": "https://www.make.com/",
+      "key_features": [
+        "Visual Workflow Builder",
+        "2000+ App Integrations",
+        "AI Agents",
+        "No-Code Platform",
+        "Real-Time Automation"
+      ],
+      "pricing_model": "Credit-based with tiered plans",
+      "pricing_details": {
+        "free": "$0 (1,000 credits/month)",
+        "core": "$9/month (10,000 credits)",
+        "pro": "$16/month (10,000 credits)",
+        "teams": "$29/month (10,000 credits)",
+        "enterprise": "Custom pricing"
+      },
+      "logo_url": "https://www.make.com/en/help/image/uuid-e5dd98b0-b81c-e95d-ff49-b5850199eac2.png"
+    },
+    {
+      "name": "Bardeen",
+      "description": "AI Copilot for GTM teams that automates tasks end-to-end across sales, account management, and customer experience.",
+      "website": "https://www.bardeen.ai/",
+      "key_features": [
+        "Magic Box (Natural Language Automation)",
+        "No-Code Builder",
+        "AI Web Scraper",
+        "200+ Integrations",
+        "GTM Workflow Automation"
+      ],
+      "pricing_model": "Credit-based with tiered plans",
+      "pricing_details": {
+        "free": "$0 (100 credits/month)",
+        "starter": "$99/month (annually, 15K credits/year)",
+        "teams": "$500/month (annually, 120K credits/year)",
+        "enterprise": "$1,500/month (500K+ credits/year)"
+      },
+      "logo_url": "https://cdn.prod.website-files.com/662fbf69a72889ec66f07685/66b46b592496c18cca268a26_Logo%20-%20Colored%20-%20Positive.svg"
+    },
+    {
+      "name": "Otter.ai",
+      "description": "The #1 AI Meeting Agent that provides live transcripts, automated summaries, action items, and advanced AI templates.",
+      "website": "https://otter.ai/",
+      "key_features": [
+        "Live Transcription (95% accuracy)",
+        "Automated Summaries",
+        "AI Chat",
+        "Action Item Capture",
+        "Multi-Language Support"
+      ],
+      "pricing_model": "Freemium with per-user pricing",
+      "pricing_details": {
+        "basic": "Free (300 mins/month)",
+        "pro": "$8.33/user/month (annually, 1200 mins)",
+        "business": "$19.99/user/month (annually, 6000 mins)",
+        "enterprise": "Custom pricing"
+      },
+      "logo_url": "https://otter.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo.4ae482a6.svg&w=96&q=75"
+    },
+    {
+      "name": "Mem",
+      "description": "The world's first AI Thought Partner providing one central place for all your ideas, meetings, and research, automatically organized.",
+      "website": "https://get.mem.ai/",
+      "key_features": [
+        "AI-Powered Organization",
+        "Voice Notes & Transcription",
+        "Meeting Notes",
+        "Context-Aware Retrieval",
+        "AI Q&A"
+      ],
+      "pricing_model": "Freemium with subscription plans",
+      "pricing_details": {
+        "free": "Free (25 notes/month)",
+        "pro": "$12/month (unlimited)",
+        "teams": "Custom pricing"
+      },
+      "logo_url": "https://framerusercontent.com/images/cerUiX9QEbaNjRCG5KnIAkiibNk.svg"
+    },
+    {
+      "name": "Reflect",
+      "description": "Note-taking tool designed to help you think better with networked notes, AI assistant, and end-to-end encryption.",
+      "website": "https://reflect.app/",
+      "key_features": [
+        "Networked Notes",
+        "GPT-4 AI Assistant",
+        "End-to-End Encryption",
+        "Calendar Integration",
+        "Voice Transcription"
+      ],
+      "pricing_model": "Paid subscription",
+      "pricing_details": {
+        "plan": "$10/month (annually)"
+      },
+      "logo_url": "https://reflect.app/home/build/q-7110c4a0.png"
+    },
+    {
+      "name": "Taskade",
+      "description": "Your Second Brain, Alive - AI-powered workspace with memory, agents, and motion for creating live apps, websites, and dashboards.",
+      "website": "https://www.taskade.com/",
+      "key_features": [
+        "AI Apps Creation",
+        "AI Agents & Automations",
+        "Project Management",
+        "Real-Time Collaboration",
+        "Mind Maps & Flowcharts"
+      ],
+      "pricing_model": "Freemium with tiered plans",
+      "pricing_details": {
+        "hobby": "Free",
+        "pro": "$20/month",
+        "ultra": "$60/month",
+        "team": "$200/month",
+        "enterprise": "Custom pricing"
+      },
+      "logo_url": "https://www.taskade.com/static_images/icons/agent_taskade.svg"
+    },
+    {
+      "name": "Motion",
+      "description": "AI-powered platform to manage work, deploy AI Employees, and coordinate both human and AI tasks to 10x team output.",
+      "website": "https://www.usemotion.com/",
+      "key_features": [
+        "AI Employees",
+        "AI Calendar",
+        "AI Projects & Tasks",
+        "AI Docs & Notes",
+        "No-Code Customization"
+      ],
+      "pricing_model": "Subscription-based with seat pricing",
+      "pricing_details": {
+        "ai_workplace": "$29/month (annually, 1K credits)",
+        "ai_employees_starter": "$49/month (annually, 10K credits)",
+        "ai_employees_light": "$66.33/month (annually, 3 seats)",
+        "ai_employees_standard": "$200.33/month (annually, 10 seats)",
+        "enterprise": "Custom pricing"
+      },
+      "logo_url": "https://cdn.prod.website-files.com/628288c5cd3e8411b90a36a4/628288c5cd3e84894e0a3762_motion-logo.svg"
+    },
+    {
+      "name": "Reclaim.ai",
+      "description": "AI calendar app for work & life that creates 40% more time for teams by auto-scheduling tasks, habits, meetings & breaks.",
+      "website": "https://reclaim.ai/",
+      "key_features": [
+        "Smart Scheduling",
+        "Focus Time Protection",
+        "Habits & Tasks",
+        "Smart Meetings",
+        "Calendar Sync"
+      ],
+      "pricing_model": "Freemium with per-seat pricing",
+      "pricing_details": {
+        "lite": "Free",
+        "starter": "$10/seat/month (annually, up to 10 seats)",
+        "business": "$15/seat/month (annually, up to 100 seats)",
+        "enterprise": "$22/seat/month (annually, 100+ seats)"
+      },
+      "logo_url": "https://cdn.prod.website-files.com/67859049c02d67b2cfcceebf/67859049c02d67b2cfccf8d9_reclaim_dbx_light.svg"
+    },
+    {
+      "name": "Grammarly",
+      "description": "AI partner that helps turn thoughts into writing that's clear, credible, and impossible to ignore.",
+      "website": "https://www.grammarly.com/",
+      "key_features": [
+        "AI Writing Assistant",
+        "Tone Detection",
+        "Plagiarism Checker",
+        "AI Text Generation",
+        "Style Guide"
+      ],
+      "pricing_model": "Freemium with per-member pricing",
+      "pricing_details": {
+        "free": "$0 (100 AI prompts/month)",
+        "pro": "$12/member/month (annually, 2000 AI prompts)",
+        "enterprise": "Custom pricing (unlimited AI prompts)"
+      },
+      "logo_url": "https://static-web.grammarly.com/1e6ajr2k4140/1hJYwlj3UP0e0LXF6zKQiU/cef26ad93e9017fd1c1dea494a2eea70/logo.svg"
+    },
+    {
+      "name": "Jasper",
+      "description": "AI marketing platform that unifies brand experience, accelerates content velocity, and automates marketing processes at scale.",
+      "website": "https://www.jasper.ai/",
+      "key_features": [
+        "AI Content Creation",
+        "Brand Voice Management",
+        "Marketing Workflows",
+        "AI Image Generation",
+        "Team Collaboration"
+      ],
+      "pricing_model": "Subscription-based per seat",
+      "pricing_details": {
+        "pro": "$59/seat/month (annually)",
+        "business": "Custom pricing (12-month commitment)"
+      },
+      "logo_url": "https://www.jasper.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fjasper-logo.d9d09469.png&w=256&q=75"
+    },
+    {
+      "name": "ClickUp",
+      "description": "The everything app for work that replaces all your software, centralizing every app, AI agent, and human in one place.",
+      "website": "https://clickup.com/",
+      "key_features": [
+        "AI Agents & ClickUp Brain",
+        "Project Management",
+        "Task Automation",
+        "100+ Features",
+        "15+ Views"
+      ],
+      "pricing_model": "Freemium with per-user pricing",
+      "pricing_details": {
+        "free": "Free Forever",
+        "unlimited": "$7/user/month (annually)",
+        "business": "$12/user/month (annually)",
+        "enterprise": "Custom pricing"
+      },
+      "logo_url": "https://clickup.com/landing/images/logo-clickup_color.svg"
+    },
+    {
+      "name": "Gamma",
+      "description": "AI design tool for effortless creation of presentations, websites, and more with AI-powered generation and editing.",
+      "website": "https://gamma.app/",
+      "key_features": [
+        "AI Presentation Generation",
+        "AI Image Models",
+        "One-Click Styling",
+        "Custom Branding",
+        "Multi-Format Export"
+      ],
+      "pricing_model": "Credit-based with tiered plans",
+      "pricing_details": {
+        "free": "Free (400 credits)",
+        "plus": "$10/month (1,000 credits/month)",
+        "pro": "$15/month (4,000 credits/month, annually)",
+        "ultra": "Custom pricing (20,000 credits/month)"
+      },
+      "logo_url": "https://gamma.app/_next/static/media/gammmmmma.532b055e.svg"
+    },
+    {
+      "name": "Fireflies.ai",
+      "description": "The #1 AI Teammate for meetings that transcribes, summarizes, searches, and analyzes all team conversations.",
+      "website": "https://fireflies.ai/",
+      "key_features": [
+        "Meeting Transcription (95% accuracy)",
+        "AI Summaries",
+        "Conversation Intelligence",
+        "100+ Languages",
+        "200+ Integrations"
+      ],
+      "pricing_model": "Freemium with per-seat pricing",
+      "pricing_details": {
+        "free": "$0 (800 mins storage/seat)",
+        "pro": "$10/seat/month (annually, 8000 mins)",
+        "business": "$19/seat/month (annually, unlimited storage)",
+        "enterprise": "$39/seat/month (annually)"
+      },
+      "logo_url": "https://fireflies.ai/_next/image?url=%2Fwebsite%2Fassets%2F_next%2Fstatic%2Fmedia%2Flogo.4ae482a6.svg&w=64&q=75"
+    }
+  ]
+}

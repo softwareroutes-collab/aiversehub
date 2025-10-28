@@ -20,11 +20,15 @@ export default function SignupPage() {
     setLoading(true)
 
     try {
+      // Sign up without email confirmation
       const { data, error } = await supabase.auth.signUp({
         email,
         password,
         options: {
           emailRedirectTo: `${window.location.origin}/api/auth/callback`,
+          data: {
+            email_confirmed: true
+          }
         },
       })
 
@@ -41,10 +45,10 @@ export default function SignupPage() {
           })
 
         if (profileError) console.error('Profile creation error:', profileError)
+        
+        // Automatically redirect to dashboard after successful signup
+        router.push('/dashboard')
       }
-
-      alert('Check your email to confirm your account!')
-      router.push('/login')
     } catch (err: any) {
       setError(err.message || 'Failed to sign up')
     } finally {

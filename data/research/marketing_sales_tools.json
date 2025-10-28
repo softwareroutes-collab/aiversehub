@@ -1,0 +1,233 @@
+{
+  "metadata": {
+    "research_date": "2025-10-28",
+    "total_tools": 16,
+    "description": "Comprehensive research on top AI marketing and sales tools"
+  },
+  "tools": [
+    {
+      "name": "Jasper",
+      "description": "AI-powered marketing platform built specifically for creating brand-consistent content at scale with purpose-built tools and agents.",
+      "website_url": "https://www.jasper.ai/",
+      "key_features": [
+        "AI Content Creation",
+        "Brand Voice Training",
+        "Marketing Workflows",
+        "Multi-language Support",
+        "Team Collaboration"
+      ],
+      "pricing_model": "Subscription-based: Pro plan at $59-69/month per seat, Business plan with custom pricing",
+      "logo_url": null
+    },
+    {
+      "name": "Surfer SEO",
+      "description": "SEO Content Optimization Platform that provides a unified workflow to ensure content visibility across Google, ChatGPT, and other AI chats.",
+      "website_url": "https://surferseo.com/",
+      "key_features": [
+        "Content Editor",
+        "Content Audit",
+        "Topical Mapping",
+        "AI Search Visibility",
+        "Surfer AI Generator"
+      ],
+      "pricing_model": "Subscription-based with modular add-ons",
+      "logo_url": "https://marketing-assets.surferseo.art/wf-cdn/62666115cfab458794bd512f/65df5d7e56cf9a3414790226_Logo%20-%20Surfer.png"
+    },
+    {
+      "name": "MarketMuse",
+      "description": "AI-powered software that tells users what content to write (and how much) to leverage their experience and rank higher where competitors are weak.",
+      "website_url": "https://www.marketmuse.com/",
+      "key_features": [
+        "Topic Authority Identification",
+        "Competitor Gap Analysis",
+        "Personalized Difficulty Scoring",
+        "AI Content Plans",
+        "Content Optimization"
+      ],
+      "pricing_model": "Contact for pricing",
+      "logo_url": "https://www.marketmuse.com/wp-content/uploads/2025/08/Group-40144-1.png"
+    },
+    {
+      "name": "Drift",
+      "description": "AI Chat agent that transforms website visitors into qualified pipeline by engaging them in real-time personalized conversations.",
+      "website_url": "https://www.salesloft.com/platform/drift",
+      "key_features": [
+        "AI Chat Agents",
+        "Live Chat",
+        "Buyer Identification",
+        "Conversation Optimization",
+        "Lead Qualification"
+      ],
+      "pricing_model": "Part of Salesloft platform packages",
+      "logo_url": "https://images.contentstack.io/v3/assets/blt48e9deb40787970b/blt205e332b64af9839/669e764335a68ec4fa6c26e5/Drift_Icon_-_Active.png"
+    },
+    {
+      "name": "HubSpot Breeze",
+      "description": "HubSpot's collection of AI tools, seamlessly integrated throughout the entire customer platform, designed to make impossible growth impossibly easy.",
+      "website_url": "https://www.hubspot.com/products/artificial-intelligence",
+      "key_features": [
+        "AI Companion",
+        "AI-powered Agents",
+        "Content Creation",
+        "Customer Service AI",
+        "Data Insights"
+      ],
+      "pricing_model": "Freemium: Breeze Assistant free, Agents and advanced features in premium editions",
+      "logo_url": "https://www.hubspot.com/hubfs/Breeze%20AI/Breeze-Logotype-Horizontal_RGB-Black.svg"
+    },
+    {
+      "name": "Salesforce Einstein",
+      "description": "The #1 Trusted AI for CRM that delivers AI-powered predictions and generated content, enabling customizable, predictive, and generative AI experiences safely within customer data.",
+      "website_url": "https://www.salesforce.com/artificial-intelligence/",
+      "key_features": [
+        "AI Predictions",
+        "Content Generation",
+        "Conversational AI",
+        "Customizable Models",
+        "Trust Layer Security"
+      ],
+      "pricing_model": "Enterprise pricing - contact sales",
+      "logo_url": "https://wp.sfdcdigital.com/en-us/wp-content/uploads/sites/4/2024/08/marquee-einstein-trust-layer.webp?w=1024"
+    },
+    {
+      "name": "Seventh Sense",
+      "description": "AI-powered email performance management system designed for HubSpot and Marketo to optimize email send times, manage audience engagement, and provide actionable insights.",
+      "website_url": "https://www.theseventhsense.com/",
+      "key_features": [
+        "Send Time Optimization",
+        "Contact Engagement Management",
+        "Email Analytics",
+        "Audience Health Management",
+        "Deliverability Optimization"
+      ],
+      "pricing_model": "Separate pricing for HubSpot and Marketo integrations",
+      "logo_url": "https://www.theseventhsense.com/hs-fs/hubfs/seventh%20sense-5.png?width=178&height=74&name=seventh%20sense-5.png"
+    },
+    {
+      "name": "Copy.ai",
+      "description": "AI-native Go-To-Market platform that infuses AI across an organization's GTM engine to unify data, connect teams, and eliminate GTM bloat.",
+      "website_url": "https://www.copy.ai/",
+      "key_features": [
+        "Content Creation",
+        "Brand Voice",
+        "Translation & Localization",
+        "Copy Agents",
+        "Infobase Repository"
+      ],
+      "pricing_model": "Freemium with paid plans",
+      "logo_url": "https://cdn.prod.website-files.com/628288c5cd3e8411b90a36a4/6797ee68ae7908e605a9a4d0_copy_logo-all-dark.svg"
+    },
+    {
+      "name": "Conversica",
+      "description": "AI Agents automate personalized, persistent conversations to generate demand, qualify leads, and drive customer acquisition.",
+      "website_url": "https://www.conversica.com/",
+      "key_features": [
+        "Lead Qualification",
+        "Personalized Conversations",
+        "Multi-channel Communication",
+        "Tech Stack Integration",
+        "Customizable AI Training"
+      ],
+      "pricing_model": "Contact for demo and pricing",
+      "logo_url": "https://cdn.prod.website-files.com/685300c814434f10e21dadd0/68774d2ec53b1254d6667fd2_logo-nav-2.svg"
+    },
+    {
+      "name": "Persado Motivation AI",
+      "description": "The only Enterprise AI platform that generates, optimizes and personalizes marketing language at scale.",
+      "website_url": "https://www.persado.com/",
+      "key_features": [
+        "AI Language Generation",
+        "Compliance & Risk Resolution",
+        "Dynamic Personalization",
+        "Performance Optimization",
+        "Enterprise-Grade Security"
+      ],
+      "pricing_model": "Enterprise pricing - contact sales",
+      "logo_url": "https://www.persado.com/wp-content/uploads/2022/10/logo-persado-white.svg"
+    },
+    {
+      "name": "ZoomInfo Chorus",
+      "description": "Conversation Intelligence for Sales that captures and analyzes all customer calls, meetings, and emails to create visibility and drive process improvements.",
+      "website_url": "https://www.zoominfo.com/products/chorus",
+      "key_features": [
+        "Sales Call Analysis",
+        "Transcriptions",
+        "Performance Coaching",
+        "Deal Intelligence",
+        "Market Insights"
+      ],
+      "pricing_model": "Contact sales for pricing",
+      "logo_url": "https://cdn.cookielaw.org/logos/30ff1653-7c5e-4a67-9f20-dc983167d25d/0190bc86-5ccb-7b17-89b6-21cead96d2dd/e0f13742-5a7d-40f8-a66e-d5daceb45f8e/ZI_logo.png"
+    },
+    {
+      "name": "Optimove",
+      "description": "Positionless Marketing Platform designed to empower marketing teams to operate without traditional limitations, enabling accelerated marketing and hyper-personalization at scale.",
+      "website_url": "https://www.optimove.com/",
+      "key_features": [
+        "AI Decisioning",
+        "Multichannel Orchestration",
+        "Dynamic Personalization",
+        "Gamified Loyalty Programs",
+        "Predictive Optimization"
+      ],
+      "pricing_model": "Custom pricing - request demo",
+      "logo_url": "https://res.cloudinary.com/dglkfckne/image/upload/v1755873284/optimove_logo_e456ccafef.svg"
+    },
+    {
+      "name": "Chatfuel",
+      "description": "Advanced messaging platform that leverages AI agents for automated sales and customer communication across WhatsApp, Instagram, Facebook, and websites.",
+      "website_url": "https://chatfuel.com/",
+      "key_features": [
+        "Multi-channel Chatbots",
+        "AI-powered Automation",
+        "Comprehensive Integrations",
+        "Sales & Support",
+        "Analytics & A/B Testing"
+      ],
+      "pricing_model": "Freemium with tiered pricing",
+      "logo_url": "https://chatfuel.com/assets/logo.svg"
+    },
+    {
+      "name": "Gong",
+      "description": "AI-powered conversation intelligence platform that converts unstructured data from spoken, written and video conversations into actionable deal and coaching insights.",
+      "website_url": "https://www.gong.io/",
+      "key_features": [
+        "AI-Powered Analysis",
+        "Call Recording & Transcription",
+        "Interaction Insights",
+        "Deal Warnings",
+        "Revenue AI"
+      ],
+      "pricing_model": "Contact sales for pricing",
+      "logo_url": null
+    },
+    {
+      "name": "Writesonic",
+      "description": "AI-powered platform for optimizing search visibility and content creation across traditional and AI search engines.",
+      "website_url": "https://writesonic.com/",
+      "key_features": [
+        "AI Article Writer",
+        "Fact-checked Content",
+        "Content Strategy",
+        "AI & Google Optimization",
+        "Brand Voice Integration"
+      ],
+      "pricing_model": "Freemium with free trial and paid plans",
+      "logo_url": "https://cdn.prod.website-files.com/6878d03e87d55da8b4937a86/6878d03e87d55da8b4937abc_logo.svg"
+    },
+    {
+      "name": "Jacquard (formerly Phrasee)",
+      "description": "Enterprise AI platform that provides brand-compliant, high-performing messaging at scale through generative AI, predictive analytics, and intelligent decisioning.",
+      "website_url": "https://www.jacquard.com/",
+      "key_features": [
+        "Generative AI",
+        "Predictive Performance",
+        "Contextual Decisioning",
+        "Dynamic Optimization",
+        "Brand Voice Calibration"
+      ],
+      "pricing_model": "Enterprise pricing - contact sales",
+      "logo_url": null
+    }
+  ]
+}

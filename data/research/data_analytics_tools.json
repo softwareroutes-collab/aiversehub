@@ -1,0 +1,344 @@
+{
+  "metadata": {
+    "title": "AI Data Analytics and Business Intelligence Tools",
+    "description": "Comprehensive research on top AI-powered data analytics and business intelligence tools",
+    "total_tools": 16,
+    "research_date": "2025-10-28",
+    "last_updated": "2025-10-28"
+  },
+  "tools": [
+    {
+      "id": 1,
+      "name": "Julius AI",
+      "website": "https://julius.ai/",
+      "description": "Julius AI is an AI data analyst that allows users to connect their data, ask questions in plain English, and get insights in seconds, without requiring any coding.",
+      "key_features": [
+        "Natural language queries",
+        "Instant visualizations",
+        "Automated reporting",
+        "Multi-source data connection",
+        "R, Python, and SQL support"
+      ],
+      "pricing_model": "Freemium",
+      "pricing_details": {
+        "Free": "$0",
+        "Plus": "$35/month",
+        "Pro": "$45/month",
+        "Max": "$200/month",
+        "Enterprise": "Starting at $5,000/month"
+      },
+      "logo_url": "https://julius.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fteam-footer.74a4e890.png&w=3840&q=75",
+      "users": "2,000,000+"
+    },
+    {
+      "id": 2,
+      "name": "DataRobot Agent Workforce Platform",
+      "website": "https://www.datarobot.com/",
+      "description": "The DataRobot Agent Workforce Platform is the only end-to-end solution designed for enterprises to build, operate, and govern secure, scalable, production-grade agentic AI, focusing on achieving outcomes rather than endless pilots.",
+      "key_features": [
+        "Replaces 50+ AI tools in single platform",
+        "Enterprise-grade AI agents",
+        "Flexible deployment options",
+        "Real-time monitoring",
+        "Automated governance"
+      ],
+      "pricing_model": "Enterprise",
+      "pricing_details": {
+        "model": "Contact sales for custom pricing"
+      },
+      "logo_url": "https://www.datarobot.com/",
+      "users": null
+    },
+    {
+      "id": 3,
+      "name": "H2O.ai (h2oGPTe)",
+      "website": "https://h2o.ai/",
+      "description": "A secure, enterprise platform that converges generative and predictive AI, purpose-built for SLMs and LLMs to operate on private, protected data.",
+      "key_features": [
+        "Generative and predictive AI convergence",
+        "Multi-model support",
+        "Deep research capabilities",
+        "Vertical AI agents",
+        "FedRAMP compliance"
+      ],
+      "pricing_model": "Enterprise",
+      "pricing_details": {
+        "model": "Contact sales for demo and pricing"
+      },
+      "logo_url": "https://h2o.ai/content/experience-fragments/h2o/us/en/site/header/master/_jcr_content/root/container/header_copy/logo.coreimg.svg/1761230525010/h2o-logo.svg",
+      "users": null
+    },
+    {
+      "id": 4,
+      "name": "MonkeyLearn",
+      "website": "https://www.monkeylearn.com/",
+      "description": "MonkeyLearn is a no-code text analytics platform that enables businesses to clean, label, and visualize customer feedback in one place.",
+      "key_features": [
+        "Text analytics and NLP",
+        "No-code interface",
+        "Sentiment analysis",
+        "Custom classifiers",
+        "API integration"
+      ],
+      "pricing_model": "Subscription",
+      "pricing_details": {
+        "API Plan": "$299/month (10k queries/month)",
+        "Studio Plan": "Contact for pricing",
+        "Academic": "Free for educational use"
+      },
+      "logo_url": "https://www.monkeylearn.com/",
+      "users": null
+    },
+    {
+      "id": 5,
+      "name": "Akkio",
+      "website": "https://www.akkio.com/",
+      "description": "Akkio AI Agents for Media Agencies empower media agencies to deliver tailored impact for clients faster by streamlining campaign workflows with advanced, media-specific AI.",
+      "key_features": [
+        "AI-powered analytics",
+        "Audience segmentation",
+        "Automated reporting",
+        "Campaign optimization",
+        "No-code predictive modeling"
+      ],
+      "pricing_model": "Subscription",
+      "pricing_details": {
+        "Free Plan": "$0 (view-only)",
+        "Basic": "$49/user/month",
+        "Standard": "$1,100/month",
+        "Enterprise": "Custom pricing"
+      },
+      "logo_url": "https://cdn.prod.website-files.com/5c97e8c9de94e8a3480419a5/682f04e35c039692f5b4aeb6_akkio-bottom-new.svg",
+      "users": null
+    },
+    {
+      "id": 6,
+      "name": "Altair RapidMiner",
+      "website": "https://altair.com/altair-rapidminer",
+      "description": "Altair® RapidMiner® is a powerful data analytics and AI platform that connects siloed data, unlocks hidden insights, and accelerates innovation with advanced analytics and AI-driven automation.",
+      "key_features": [
+        "Data integration and preparation",
+        "Generative AI capabilities",
+        "AI agent development",
+        "Governance framework",
+        "Unlimited scalability"
+      ],
+      "pricing_model": "Enterprise",
+      "pricing_details": {
+        "model": "Free trials available, contact for pricing"
+      },
+      "logo_url": "https://altair.com/images/default-source/content-images/altair-rapidminer-platform_hero_1920x500-3.png",
+      "users": null
+    },
+    {
+      "id": 7,
+      "name": "Polymer",
+      "website": "https://www.polymersearch.com/",
+      "description": "Polymer is an AI-driven embedded analytics solution designed to seamlessly integrate AI-powered insights into applications, empowering users with real-time, self-serve, secure, and scalable data access.",
+      "key_features": [
+        "Embedded analytics",
+        "AI-generated dashboards",
+        "Conversational AI",
+        "White-labeled design",
+        "API integration"
+      ],
+      "pricing_model": "Subscription",
+      "pricing_details": {
+        "API Access": "Starting at $500/month",
+        "Custom Plans": "Based on data volume and user access"
+      },
+      "logo_url": "https://cdn.prod.website-files.com/6141c766b4919f865b6cb85b/6195045762a12082d1efa3ff_logo%20(1).svg",
+      "users": null
+    },
+    {
+      "id": 8,
+      "name": "ThoughtSpot Agentic Analytics Platform",
+      "website": "https://www.thoughtspot.com/",
+      "description": "The ThoughtSpot Agentic Analytics Platform empowers every decision with live, explainable AI insights—right inside your tools and workflows.",
+      "key_features": [
+        "AI agents (Spotter 3)",
+        "Natural language queries",
+        "Embedded analytics",
+        "Semantic modeling",
+        "Analyst studio with SQL/Python/R"
+      ],
+      "pricing_model": "Enterprise",
+      "pricing_details": {
+        "model": "Contact sales for pricing, free trial available"
+      },
+      "logo_url": "https://www.thoughtspot.com/images/ts_2025_logo.svg",
+      "users": null
+    },
+    {
+      "id": 9,
+      "name": "Tableau",
+      "website": "https://www.tableau.com/",
+      "description": "Tableau is a leading business intelligence and analytics software that helps individuals and organizations see, understand, and act on data through a visual analytics platform.",
+      "key_features": [
+        "Visual analytics platform",
+        "AI/ML integration",
+        "Agentic analytics",
+        "Multi-deployment options",
+        "Natural language queries"
+      ],
+      "pricing_model": "Subscription",
+      "pricing_details": {
+        "Creator": "$75/user/month (billed annually)",
+        "Explorer": "$42/user/month (billed annually)",
+        "Viewer": "$15/user/month (billed annually)",
+        "Tableau+": "Premium tier with enhanced Q&A"
+      },
+      "logo_url": "https://www.tableau.com/themes/custom/tableau_www/logo.v2.svg",
+      "users": null
+    },
+    {
+      "id": 10,
+      "name": "Microsoft Power BI",
+      "website": "https://www.microsoft.com/en-us/power-platform/products/power-bi",
+      "description": "Power BI is a unified, scalable platform for self-service and enterprise business intelligence (BI) that connects to and visualizes any data, seamlessly infusing visuals into everyday applications.",
+      "key_features": [
+        "Copilot AI features",
+        "Natural language report creation",
+        "DAX query assistance",
+        "Microsoft 365 integration",
+        "Multi-source data connection"
+      ],
+      "pricing_model": "Freemium",
+      "pricing_details": {
+        "Free": "$0",
+        "Power BI Pro": "$14/user/month (billed annually)",
+        "Power BI Premium Per User": "$24/user/month (billed annually)",
+        "Microsoft Fabric": "Variable pricing based on capacity"
+      },
+      "logo_url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1068058-Icon-PowerBI?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=96&hei=96&qlt=100&fit=constrain",
+      "users": null
+    },
+    {
+      "id": 11,
+      "name": "KNIME Analytics Platform",
+      "website": "https://www.knime.com/",
+      "description": "KNIME provides intuitive visual workflows for ETL, data analytics, predictive AI, and data-aware agent building, enabling reliable AI and comprehensive data work.",
+      "key_features": [
+        "Visual workflow design",
+        "300+ data source connectors",
+        "End-to-end data science",
+        "Open source platform",
+        "MLOps capabilities"
+      ],
+      "pricing_model": "Freemium",
+      "pricing_details": {
+        "Free": "KNIME Analytics Platform (open source)",
+        "Team Plan": "Contact for pricing",
+        "Enterprise": "Contact for pricing"
+      },
+      "logo_url": "https://www.knime.com/images/knime-logo.svg",
+      "users": null
+    },
+    {
+      "id": 12,
+      "name": "Qlik Sense",
+      "website": "https://www.qlik.com/us/products/qlik-sense",
+      "description": "Qlik Sense On-Premise is a modern analytics platform designed to provide next-level on-premises insight and analytics, empowering users with AI-powered insights and predictions for intelligent action.",
+      "key_features": [
+        "Associative analytics engine",
+        "AI-powered augmented analytics",
+        "Natural language interaction",
+        "Intelligent alerting",
+        "Mobile and embedded analytics"
+      ],
+      "pricing_model": "Enterprise",
+      "pricing_details": {
+        "model": "Contact sales for pricing",
+        "Cloud": "Free 30-day trial available"
+      },
+      "logo_url": "https://assets.qlik.com/image/upload/q_auto/v1713297745/qlik/logos/logo-qlik_d49uek.svg",
+      "users": null
+    },
+    {
+      "id": 13,
+      "name": "Alteryx One",
+      "website": "https://www.alteryx.com/",
+      "description": "Alteryx is a leading AI and data analytics company that powers actionable insights that help organizations drive smarter, faster decisions through analytics automation.",
+      "key_features": [
+        "Analytics automation",
+        "AI-ready data preparation",
+        "No-code workflow design",
+        "Predictive analytics",
+        "1000+ data source connectors"
+      ],
+      "pricing_model": "Subscription",
+      "pricing_details": {
+        "Starter Edition": "$250/month (USD)",
+        "Professional Edition": "Contact sales",
+        "Enterprise": "Contact sales"
+      },
+      "logo_url": "https://www.alteryx.com/",
+      "users": null
+    },
+    {
+      "id": 14,
+      "name": "Sisense",
+      "website": "https://www.sisense.com/",
+      "description": "Sisense delivers an AI-powered analytics platform that makes modeling, visualizing, customizing, and integrating analytics effortless.",
+      "key_features": [
+        "Embedded analytics",
+        "Generative AI analytics",
+        "Sisense Intelligence AI assistant",
+        "Custom analytics integration",
+        "Code-free to code-first tools"
+      ],
+      "pricing_model": "Enterprise",
+      "pricing_details": {
+        "Essential": "$40,000/year",
+        "Advanced": "$69,000/year",
+        "Enterprise": "Custom pricing"
+      },
+      "logo_url": "https://www.sisense.com/",
+      "users": null
+    },
+    {
+      "id": 15,
+      "name": "Zoho Analytics",
+      "website": "https://www.zoho.com/analytics/",
+      "description": "Zoho Analytics is an Agentic AI-Powered Self-Service BI and Analytics Platform designed to help users go from data to insights in minutes by connecting, analyzing, and visualizing data.",
+      "key_features": [
+        "500+ data source connectors",
+        "Ask Zia AI assistant",
+        "Automated insights",
+        "Visual analysis with 50+ chart types",
+        "Embedded analytics"
+      ],
+      "pricing_model": "Freemium",
+      "pricing_details": {
+        "Free": "15-day trial",
+        "Basic": "$30/month (2 users)",
+        "Standard": "$60/month (5 users)",
+        "Premium": "$145/month (15 users)",
+        "Enterprise": "$575/month"
+      },
+      "logo_url": "https://www.zoho.com/analytics/",
+      "users": null
+    },
+    {
+      "id": 16,
+      "name": "Domo",
+      "website": "https://www.domo.com/",
+      "description": "The Domo AI and Data Products Platform is a comprehensive suite of tools designed to connect and prepare data from any source, enable extensive data exploration, and build powerful data products to accelerate business-critical insights, all supported by AI assistance.",
+      "key_features": [
+        "AI-powered agents",
+        "1000+ data source connectors",
+        "Real-time business intelligence",
+        "Workflow automation",
+        "Consumption-based pricing"
+      ],
+      "pricing_model": "Consumption-based",
+      "pricing_details": {
+        "model": "Credit-based pricing, unlimited users",
+        "Estimated": "$20,000-$200,000/year depending on usage",
+        "Free trial": "Available"
+      },
+      "logo_url": "https://cdn.prod.website-files.com/679b91372d2e093f2a4287aa/679cd9520edc5e8eea7c0f76_domo-svg.svg",
+      "users": null
+    }
+  ]
+}
