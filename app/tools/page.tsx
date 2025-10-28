@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, Suspense } from 'react'
 import { Search, Filter, Eye, MousePointerClick, ChevronLeft, ChevronRight } from 'lucide-react'
 import Link from 'next/link'
 import { createClient } from '@/lib/supabase-client'
@@ -27,7 +27,7 @@ interface Category {
   slug: string
 }
 
-export default function ToolsPage() {
+function ToolsPageContent() {
   const searchParams = useSearchParams()
   const [tools, setTools] = useState<Tool[]>([])
   const [categories, setCategories] = useState<Category[]>([])
@@ -290,5 +290,28 @@ export default function ToolsPage() {
         </div>
       </div>
     </div>
+  )
+}
+
+export default function ToolsPage() {
+  return (
+    <Suspense fallback={
+      <div className="bg-gray-50 min-h-screen">
+        <div className="bg-white border-b">
+          <div className="container mx-auto px-4 py-8">
+            <h1 className="text-4xl font-bold mb-4">Browse AI Tools</h1>
+            <p className="text-gray-600">Discover and explore the best AI tools for your needs</p>
+          </div>
+        </div>
+        <div className="container mx-auto px-4 py-8">
+          <div className="text-center py-12">
+            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto"></div>
+            <p className="mt-4 text-gray-600">Loading...</p>
+          </div>
+        </div>
+      </div>
+    }>
+      <ToolsPageContent />
+    </Suspense>
   )
 }
